@@ -357,9 +357,40 @@ export default function Home() {
 
       {/* TESTIMONIALS */}
       <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
-        {/* Decorative background element */}
-        <div className="absolute -top-24 -right-24 w-96 h-96 bg-white opacity-5 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 w-full h-full bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjEiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4xIi8+PC9zdmc+')] opacity-20"></div>
+        {/* Soft glow */}
+        <div className="absolute -top-24 -right-24 w-96 h-96 bg-white opacity-5 rounded-full blur-3xl pointer-events-none"></div>
+        {/* Architectural blueprint pattern */}
+        <svg className="absolute inset-0 w-full h-full pointer-events-none opacity-[0.07]" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="testimonials-arch" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+              {/* Blueprint grid */}
+              <path d="M 120 0 L 0 0 0 120" fill="none" stroke="white" strokeWidth="0.6"/>
+              <line x1="60" y1="0" x2="60" y2="120" stroke="white" strokeWidth="0.25" strokeDasharray="3 5"/>
+              <line x1="0" y1="60" x2="120" y2="60" stroke="white" strokeWidth="0.25" strokeDasharray="3 5"/>
+              {/* Floor plan room layout (top-left quadrant) */}
+              <rect x="8" y="8" width="44" height="44" fill="none" stroke="white" strokeWidth="0.6"/>
+              <line x1="8" y1="30" x2="52" y2="30" stroke="white" strokeWidth="0.35"/>
+              <line x1="28" y1="8" x2="28" y2="52" stroke="white" strokeWidth="0.35"/>
+              {/* Door swing */}
+              <path d="M 8 44 A 8 8 0 0 0 16 52" fill="none" stroke="white" strokeWidth="0.35"/>
+              <line x1="8" y1="44" x2="16" y2="44" stroke="white" strokeWidth="0.35"/>
+              {/* Dimension ticks */}
+              <line x1="8" y1="56" x2="52" y2="56" stroke="white" strokeWidth="0.3"/>
+              <line x1="8" y1="53" x2="8" y2="59" stroke="white" strokeWidth="0.3"/>
+              <line x1="52" y1="53" x2="52" y2="59" stroke="white" strokeWidth="0.3"/>
+              {/* House elevation (bottom-right quadrant) */}
+              <polyline points="75,108 75,80 108,80 108,108" fill="none" stroke="white" strokeWidth="0.6"/>
+              <polyline points="70,80 91,65 112,80" fill="none" stroke="white" strokeWidth="0.6"/>
+              {/* Window */}
+              <rect x="80" y="87" width="10" height="10" fill="none" stroke="white" strokeWidth="0.4"/>
+              <line x1="85" y1="87" x2="85" y2="97" stroke="white" strokeWidth="0.3"/>
+              <line x1="80" y1="92" x2="90" y2="92" stroke="white" strokeWidth="0.3"/>
+              {/* Door */}
+              <rect x="96" y="93" width="8" height="15" fill="none" stroke="white" strokeWidth="0.4"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#testimonials-arch)"/>
+        </svg>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
