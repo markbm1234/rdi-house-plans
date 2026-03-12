@@ -48,7 +48,7 @@ export default function Home() {
   return (
     <PageLayout>
       {/* HERO SECTION */}
-      <section className="relative min-h-[92vh] flex items-center overflow-hidden bg-foreground">
+      <section className="relative flex items-center overflow-hidden bg-foreground">
         <div className="absolute inset-0 z-0">
           <img 
             src="/images/hero-home.jpg" 
@@ -59,23 +59,23 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
         </div>
 
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-28 lg:py-32">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-12 lg:pt-28 lg:pb-14">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
             {/* LEFT — Headline & Copy */}
             <div>
               <FadeIn delay={0.1} direction="up">
-                <span className="inline-block py-1 px-3 rounded-full bg-primary/30 backdrop-blur-md border border-primary/40 text-white font-sans text-xs font-bold tracking-widest uppercase mb-6">
+                <span className="inline-block py-1 px-3 rounded-full bg-primary/30 backdrop-blur-md border border-primary/40 text-white font-sans text-xs font-bold tracking-widest uppercase mb-4">
                   Hattiesburg, Mississippi
                 </span>
               </FadeIn>
               <FadeIn delay={0.25} direction="up">
-                <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6 leading-tight">
+                <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-4 leading-tight">
                   Timeless Home Design, Created for the Way You Live.
                 </h1>
               </FadeIn>
               <FadeIn delay={0.4} direction="up">
-                <p className="text-base md:text-lg text-white/85 mb-8 font-sans leading-relaxed max-w-xl">
+                <p className="text-base md:text-lg text-white/85 mb-5 font-sans leading-relaxed max-w-xl">
                   Residential Designs helps families across Hattiesburg and South Mississippi create custom homes and practical plan solutions tailored to their land, lifestyle, and goals.
                 </p>
               </FadeIn>
@@ -92,7 +92,7 @@ export default function Home() {
 
             {/* RIGHT — Contact Form */}
             <FadeIn delay={0.3} direction="left">
-              <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 md:p-8 shadow-2xl">
+              <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 md:p-6 shadow-2xl">
                 {submitted ? (
                   <div className="text-center py-8">
                     <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -104,12 +104,12 @@ export default function Home() {
                   </div>
                 ) : (
                   <>
-                    <div className="mb-5">
-                      <h2 className="text-xl font-display font-bold text-white mb-1">Get Started Today</h2>
+                    <div className="mb-4">
+                      <h2 className="text-xl font-display font-bold text-white mb-0.5">Get Started Today</h2>
                       <p className="text-white/70 text-sm font-sans">Tell us about your project — no obligation.</p>
                     </div>
 
-                    <form onSubmit={handleSubmit} className="space-y-4">
+                    <form onSubmit={handleSubmit} className="space-y-3">
                       <div className="grid grid-cols-2 gap-3">
                         <div>
                           <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">First Name</label>
@@ -168,7 +168,7 @@ export default function Home() {
                           name="vision"
                           value={formData.vision}
                           onChange={handleChange}
-                          rows={3}
+                          rows={2}
                           placeholder="Tell us about your dream home — style, size, must-haves, location..."
                           className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all resize-none"
                         />
