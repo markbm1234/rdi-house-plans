@@ -111,9 +111,9 @@ export function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-8 pb-6 flex flex-wrap items-center justify-center gap-8">
-          <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer" className="h-12 w-auto object-contain brightness-0 invert opacity-60" />
-          <img src="/images/logo-aibd.png" alt="American Institute of Building Design" className="h-10 w-auto object-contain brightness-0 invert opacity-60" />
-          <img src="/images/logo-nahb.png" alt="National Association of Home Builders" className="h-9 w-auto object-contain brightness-0 invert opacity-60" />
+          <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer" className="h-24 w-auto object-contain brightness-0 invert opacity-60" />
+          <img src="/images/logo-aibd.png" alt="American Institute of Building Design" className="h-20 w-auto object-contain brightness-0 invert opacity-60" />
+          <img src="/images/logo-nahb.png" alt="National Association of Home Builders" className="h-[72px] w-auto object-contain brightness-0 invert opacity-60" />
         </div>
 
         <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">

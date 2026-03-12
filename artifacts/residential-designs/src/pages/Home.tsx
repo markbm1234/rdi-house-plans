@@ -226,9 +226,9 @@ export default function Home() {
           <div className="flex flex-col items-center">
             <p className="text-xs font-sans font-bold tracking-[0.2em] uppercase text-muted-foreground mb-6">Certified &amp; Proud Member</p>
             <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16">
-              <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer" className="h-20 md:h-24 w-auto object-contain" />
-              <img src="/images/logo-aibd.png" alt="American Institute of Building Design" className="h-16 md:h-20 w-auto object-contain" />
-              <img src="/images/logo-nahb.png" alt="National Association of Home Builders" className="h-14 md:h-16 w-auto object-contain" />
+              <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer" className="h-[136px] md:h-[163px] w-auto object-contain" />
+              <img src="/images/logo-aibd.png" alt="American Institute of Building Design" className="h-[109px] md:h-[136px] w-auto object-contain" />
+              <img src="/images/logo-nahb.png" alt="National Association of Home Builders" className="h-[95px] md:h-[109px] w-auto object-contain" />
             </div>
           </div>
         </div>

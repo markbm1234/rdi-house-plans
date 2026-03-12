@@ -57,9 +57,9 @@ export default function About() {
                 <div className="mt-10 pt-8 border-t border-border">
                   <p className="text-xs font-sans font-bold tracking-[0.2em] uppercase text-muted-foreground mb-5">Credentials &amp; Memberships</p>
                   <div className="flex flex-wrap items-center gap-8">
-                    <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer" className="h-20 w-auto object-contain" />
-                    <img src="/images/logo-aibd.png" alt="American Institute of Building Design" className="h-16 w-auto object-contain" />
-                    <img src="/images/logo-nahb.png" alt="National Association of Home Builders" className="h-14 w-auto object-contain" />
+                    <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer" className="h-[136px] w-auto object-contain" />
+                    <img src="/images/logo-aibd.png" alt="American Institute of Building Design" className="h-[109px] w-auto object-contain" />
+                    <img src="/images/logo-nahb.png" alt="National Association of Home Builders" className="h-[95px] w-auto object-contain" />
                   </div>
                 </div>
               </FadeIn>
