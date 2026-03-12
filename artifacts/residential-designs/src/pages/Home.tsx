@@ -220,6 +220,20 @@ export default function Home() {
         </div>
       </section>
 
+      {/* CREDENTIALS STRIP */}
+      <section className="py-10 bg-background border-b border-border/50">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col items-center">
+            <p className="text-xs font-sans font-bold tracking-[0.2em] uppercase text-muted-foreground mb-6">Certified &amp; Proud Member</p>
+            <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16">
+              <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer" className="h-20 md:h-24 w-auto object-contain" />
+              <img src="/images/logo-aibd.png" alt="American Institute of Building Design" className="h-16 md:h-20 w-auto object-contain" />
+              <img src="/images/logo-nahb.png" alt="National Association of Home Builders" className="h-14 md:h-16 w-auto object-contain" />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ABOUT PREVIEW */}
       <section className="py-24 bg-background relative">
         <div className="absolute top-0 right-0 w-1/3 h-full bg-secondary/50 rounded-l-[100px] hidden lg:block -z-10" />
