@@ -3,7 +3,7 @@ import { useState } from "react";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/ui/FadeIn";
-import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Building, Send, CheckCircle } from "lucide-react";
+import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Send, CheckCircle } from "lucide-react";
 
 export default function Home() {
   const [formData, setFormData] = useState({
@@ -66,7 +66,7 @@ export default function Home() {
             <div>
               <FadeIn delay={0.1} direction="up">
                 <span className="inline-block py-1 px-3 rounded-full bg-primary/30 backdrop-blur-md border border-primary/40 text-white font-sans text-xs font-bold tracking-widest uppercase mb-4">
-                  Hattiesburg, Mississippi
+                  House Plans in Hattiesburg and South Mississippi
                 </span>
               </FadeIn>
               <FadeIn delay={0.25} direction="up">
@@ -81,7 +81,7 @@ export default function Home() {
               </FadeIn>
               <FadeIn delay={0.55} direction="up">
                 <div className="flex flex-wrap gap-4 text-sm text-white/70 font-sans">
-                  {["35+ Years of Experience", "CPBD Certified", "Custom & Stock Plans"].map(t => (
+                  {["35+ Years of Experience", "Certified Professional Building Designer"].map(t => (
                     <span key={t} className="flex items-center gap-1.5">
                       <CheckCircle className="w-4 h-4 text-accent shrink-0" /> {t}
                     </span>
@@ -185,7 +185,7 @@ export default function Home() {
                       </button>
 
                       <p className="text-white/50 text-xs text-center font-sans">
-                        Or call Stephen directly: <a href="tel:6012644403" className="text-white/70 hover:text-accent transition-colors font-semibold">601-264-4403</a>
+                        Or call us directly: <a href="tel:6012644403" className="text-white/70 hover:text-accent transition-colors font-semibold">601-264-4403</a>
                       </p>
                     </form>
                   </>
@@ -285,7 +285,6 @@ export default function Home() {
               { title: "Custom Home Design", desc: "One-of-a-kind homes tailored to your family, lot, and lifestyle.", icon: PenTool },
               { title: "Stock House Plans", desc: "Beautiful, functional pre-designed plans that save time and money.", icon: HomeIcon },
               { title: "Plan Modifications", desc: "Adjust any existing plan to better fit your specific needs.", icon: Crown },
-              { title: "Additions & Renovations", desc: "Seamlessly blend new spaces into your existing home.", icon: Building },
               { title: "Small Commercial", desc: "Design for select small commercial projects in South MS.", icon: DraftingCompass },
               { title: "Construction Plans", desc: "Practical, buildable documents ready for permitting and builders.", icon: CheckCircle2 },
             ].map((service, i) => (
@@ -410,7 +409,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <FadeIn>
               <h2 className="text-accent font-bold tracking-widest uppercase text-sm mb-3">Client Stories</h2>
-              <h3 className="text-4xl md:text-5xl font-display font-bold">What Our Clients Say</h3>
+              <h3 className="text-4xl md:text-5xl font-display font-bold text-white">What Our Clients Say</h3>
             </FadeIn>
           </div>
 

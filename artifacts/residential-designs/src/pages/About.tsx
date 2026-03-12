@@ -50,7 +50,7 @@ export default function About() {
                     "A good home design shouldn't just look beautiful on paper," Stephen says. "It has to be buildable, it has to respect the budget, and most importantly, it has to feel like home the moment you walk through the door."
                   </p>
                   <p>
-                    Based in Hattiesburg, MS, Stephen has designed hundreds of custom homes, modified countless stock plans, and helped families navigate the often overwhelming process of building a house. His approach is rooted in listening, advising, and delivering quality construction documents that builders trust.
+                    Based in Hattiesburg, MS, Stephen has designed thousands of custom homes, modified countless stock plans, and helped families navigate the often overwhelming process of building a house. His approach is rooted in listening, advising, and delivering quality construction documents that builders trust.
                   </p>
                 </div>
 
@@ -92,7 +92,7 @@ export default function About() {
                 <div className="bg-primary-foreground/5 p-8 rounded-2xl border border-white/10 hover:bg-primary-foreground/10 transition-colors h-full">
                   <value.icon className="w-10 h-10 text-accent mb-6" />
                   <h4 className="text-xl font-display font-bold mb-3">{value.title}</h4>
-                  <p className="text-primary-foreground/70 leading-relaxed">{value.desc}</p>
+                  <p className="text-white/90 leading-relaxed">{value.desc}</p>
                 </div>
               </FadeIn>
             ))}

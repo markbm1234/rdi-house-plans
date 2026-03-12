@@ -81,7 +81,6 @@ export function Footer() {
               <li className="text-white/70">Custom Home Design</li>
               <li className="text-white/70">Stock House Plans</li>
               <li className="text-white/70">Plan Modifications</li>
-              <li className="text-white/70">Additions & Renovations</li>
               <li className="text-white/70">Small Commercial</li>
             </ul>
           </div>

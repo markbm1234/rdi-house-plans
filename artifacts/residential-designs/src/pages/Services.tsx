@@ -30,14 +30,6 @@ export default function Services() {
       alt: "Drafting tools on a plan",
     },
     {
-      id: "additions",
-      title: "Additions & Renovations",
-      subtitle: "Grow in place",
-      desc: "Love your neighborhood but outgrown your house? We help homeowners think through additions and major renovations. A successful addition looks like it was always part of the original home, and that requires careful architectural planning.",
-      img: "/images/service-renovation.jpg",
-      alt: "House undergoing renovation or framing",
-    },
-    {
       id: "commercial",
       title: "Small Commercial Design",
       subtitle: "Business spaces that work",
@@ -74,9 +66,15 @@ export default function Services() {
                       <p className="text-lg text-muted-foreground leading-relaxed mb-8">
                         {service.desc}
                       </p>
-                      <Link href="/contact">
-                        <Button variant="outline">Discuss This Service</Button>
-                      </Link>
+                      {service.id === "stock" ? (
+                        <a href="https://houseplangallery.com/collections/best-sellers" target="_blank" rel="noopener noreferrer">
+                          <Button variant="outline">View Our Stock Plans</Button>
+                        </a>
+                      ) : (
+                        <Link href="/contact">
+                          <Button variant="outline">Discuss This Service</Button>
+                        </Link>
+                      )}
                     </FadeIn>
                   </div>
                   <div className={`order-1 ${isEven ? 'lg:order-1' : 'lg:order-2'}`}>
