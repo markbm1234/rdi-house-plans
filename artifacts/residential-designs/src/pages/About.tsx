@@ -27,7 +27,7 @@ export default function About() {
                   <div className="absolute inset-0 bg-primary/10 rounded-2xl transform translate-x-4 translate-y-4 -z-10" />
                   {/* architect reviewing blueprints */}
                   <img 
-                    src="https://pixabay.com/get/gbaf56faa2f759940a41190b0a680a2b59d1c0974f9c5c6620eae9f397157bc09e80fee7c0220fe964dbe8ada5e352e624ebf176dd4e08a7b746ae1ff306a7af7_1280.jpg" 
+                    src="/images/about-stephen.jpg" 
                     alt="Architect reviewing plans" 
                     className="rounded-2xl shadow-xl w-full h-[600px] object-cover"
                   />

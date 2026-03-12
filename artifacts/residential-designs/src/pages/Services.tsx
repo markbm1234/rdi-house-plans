@@ -10,7 +10,7 @@ export default function Services() {
       title: "Custom Home Design",
       subtitle: "Start with a blank canvas",
       desc: "Work directly with Stephen to create a one-of-a-kind home tailored specifically to your family, your lot, your style, and your budget. We take your ideas, magazine clippings, and Pinterest boards and translate them into a cohesive, buildable plan.",
-      img: "https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&q=80&w=1000",
+      img: "/images/service-custom.jpg",
       alt: "Beautiful open concept home interior",
     },
     {
@@ -18,7 +18,7 @@ export default function Services() {
       title: "Stock House Plans",
       subtitle: "Proven designs, ready to go",
       desc: "Browse our portfolio of beautiful, functional pre-designed plans. Stock plans are an excellent way to save time and design fees while still getting a high-quality home. Many of our stock plans have been built multiple times, proving their livability.",
-      img: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1000",
+      img: "/images/service-stock.jpg",
       alt: "House floor plan blueprints",
     },
     {
@@ -26,7 +26,7 @@ export default function Services() {
       title: "House Plan Modifications",
       subtitle: "Make it yours",
       desc: "Found a plan you almost love? We can adjust any existing plan to better fit your life. Whether you need to stretch the garage, reconfigure the kitchen, add a bedroom, or change the exterior style, we make the modifications seamlessly.",
-      img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=1000",
+      img: "/images/about-drafting.jpg",
       alt: "Drafting tools on a plan",
     },
     {
@@ -34,7 +34,7 @@ export default function Services() {
       title: "Additions & Renovations",
       subtitle: "Grow in place",
       desc: "Love your neighborhood but outgrown your house? We help homeowners think through additions and major renovations. A successful addition looks like it was always part of the original home, and that requires careful architectural planning.",
-      img: "https://images.unsplash.com/photo-1448630360428-1451af11677c?auto=format&fit=crop&q=80&w=1000",
+      img: "/images/service-renovation.jpg",
       alt: "House undergoing renovation or framing",
     },
     {
@@ -42,7 +42,7 @@ export default function Services() {
       title: "Small Commercial Design",
       subtitle: "Business spaces that work",
       desc: "We also offer design services for select small commercial projects in South Mississippi. We understand the specific needs of professional offices, boutique retail, and small service buildings, focusing on both curb appeal and functional workflow.",
-      img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1000",
+      img: "/images/plan-commercial.jpg",
       alt: "Small commercial office building exterior",
     },
   ];

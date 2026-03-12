@@ -12,7 +12,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           {/* landing page hero modern farmhouse exterior */}
           <img 
-            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=2000" 
+            src="/images/hero-home.jpg" 
             alt="Beautiful modern farmhouse exterior" 
             className="w-full h-full object-cover opacity-60"
           />
@@ -85,7 +85,7 @@ export default function Home() {
                 <div className="absolute -inset-4 bg-accent/10 rounded-2xl transform -rotate-3 -z-10" />
                 {/* architect drafting desk plans */}
                 <img 
-                  src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=1000" 
+                  src="/images/about-drafting.jpg" 
                   alt="Stephen Mathis drafting plans" 
                   className="rounded-2xl shadow-2xl object-cover h-[500px] w-full"
                 />
@@ -174,7 +174,7 @@ export default function Home() {
                   <div className="overflow-hidden rounded-2xl mb-4 relative aspect-[4/3]">
                     {/* modern farmhouse southern style home exterior */}
                     <img 
-                      src="https://pixabay.com/get/g5952f4e6d442f00b06b4fb1eee70d3d4b6f4b76cb5f24538b94cc8e1d64790c5003014b558ab71587ee16cf7a3b0ef7d22cfa91d4721ac1c3956937d291bf33f_1280.jpg" 
+                      src="/images/plan-magnolia.jpg" 
                       alt="The Magnolia Plan" 
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
@@ -193,7 +193,7 @@ export default function Home() {
                   <div className="overflow-hidden rounded-2xl mb-4 relative aspect-[4/3]">
                     {/* luxury custom home exterior sunset */}
                     <img 
-                      src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1000" 
+                      src="/images/plan-cypress.jpg" 
                       alt="The Cypress Ridge Plan" 
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />

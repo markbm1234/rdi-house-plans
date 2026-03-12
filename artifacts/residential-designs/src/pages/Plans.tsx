@@ -14,7 +14,7 @@ const PLANS = [
     baths: 2,
     type: "Stock Plan",
     style: "Classic Southern Farmhouse",
-    image: "https://images.unsplash.com/photo-1583847268964-b28ce7d49f10?auto=format&fit=crop&q=80&w=800",
+    image: "/images/plan-magnolia.jpg",
     category: "stock"
   },
   {
@@ -25,7 +25,7 @@ const PLANS = [
     baths: 3,
     type: "Custom Home",
     style: "Modern Transitional",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800",
+    image: "/images/plan-cypress.jpg",
     category: "custom"
   },
   {
@@ -36,7 +36,7 @@ const PLANS = [
     baths: 2,
     type: "Stock Plan",
     style: "Cottage Style",
-    image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800",
+    image: "/images/plan-camellia.jpg",
     category: "stock"
   },
   {
@@ -47,7 +47,7 @@ const PLANS = [
     baths: 3.5,
     type: "Custom Home",
     style: "Modern Farmhouse",
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800",
+    image: "/images/hero-home.jpg",
     category: "custom"
   },
   {
@@ -58,7 +58,7 @@ const PLANS = [
     baths: 2,
     type: "Stock Plan",
     style: "Craftsman",
-    image: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&q=80&w=800",
+    image: "/images/plan-craftsman.jpg",
     category: "stock"
   },
   {
@@ -69,7 +69,7 @@ const PLANS = [
     baths: 2,
     type: "Small Commercial",
     style: "Professional Office",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    image: "/images/plan-commercial.jpg",
     category: "commercial"
   },
   {
@@ -80,7 +80,7 @@ const PLANS = [
     baths: 2.5,
     type: "Custom Home",
     style: "Traditional Southern",
-    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800",
+    image: "/images/plan-pecan.jpg",
     category: "custom"
   },
   {
@@ -91,7 +91,7 @@ const PLANS = [
     baths: 2,
     type: "Stock Plan",
     style: "Charming Details",
-    image: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&q=80&w=800",
+    image: "/images/plan-azalea.jpg",
     category: "stock"
   }
 ];
