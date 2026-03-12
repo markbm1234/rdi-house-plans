@@ -1,0 +1,317 @@
+Build a professional, high-end, mobile-responsive website for a custom home designer in Hattiesburg, Mississippi.
+
+Business name: Residential Designs
+Owner: Stephen Mathis
+Email: stephen@residentialdesigns.com
+Phone: 601-264-4403
+
+Business background:
+- Stephen Mathis has 35+ years of experience in home design.
+- He is a Certified Professional Building Designer (CPBD).
+- Residential Designs specializes in custom residential design, stock house plans, and some small commercial design work.
+- The company primarily serves Hattiesburg, Mississippi and the surrounding South Mississippi area.
+- The ideal audience includes families building custom homes, people looking to modify or purchase house plans, and small business owners needing practical, attractive small commercial design.
+- The site should position Stephen as a highly experienced, trustworthy, locally respected design professional.
+
+Primary goals of the website:
+- Make Residential Designs look credible, established, and highly professional
+- Clearly communicate Stephen’s experience, certification, and services
+- Generate leads from people interested in custom home design, stock plans, and plan modifications
+- Encourage visitors to call, email, or submit a contact form
+- Create a polished online presence that feels warm, regional, and visually appealing
+
+Visual style and branding direction:
+- Modern farmhouse visual style
+- Clean, elegant, warm, and professional
+- Inspired by upscale Southern homes
+- Use a neutral, natural color palette with whites, warm grays, wood-inspired tones, muted greens, and soft black accents
+- The design should feel timeless, not trendy
+- Use high-end custom home imagery and tasteful architectural visuals
+- Strong typography, generous spacing, beautiful image sections
+- The site should feel like a premium local design firm, not a generic template
+- Mobile responsive and polished on all screen sizes
+
+Overall brand feel:
+Residential Designs should feel like a trusted South Mississippi custom home design firm with decades of experience. The site should communicate that Stephen understands how families in this region live, build, and want their homes to function. He should come across as practical, talented, experienced, and easy to work with.
+
+Build the website with the following pages and sections:
+
+1. HOME PAGE
+
+Hero section:
+- Large, beautiful hero image featuring a high-end modern farmhouse style home
+- Strong headline
+- Supporting subheadline
+- Primary CTA button
+- Secondary CTA button
+
+Suggested headline options:
+- Custom Home Design for South Mississippi Living
+- Timeless Home Design, Created for the Way You Live
+- Custom House Plans and Residential Design in Hattiesburg, Mississippi
+- Thoughtful Design. Practical Plans. 35+ Years of Experience.
+
+Suggested subheadline:
+Residential Designs helps families and property owners across Hattiesburg and South Mississippi create custom homes, stock plan solutions, and practical design plans tailored to their land, lifestyle, and goals.
+
+CTA buttons:
+- Request a Consultation
+- View Plans
+- Contact Stephen
+
+Include a trust/credentials section near the top:
+- 35+ Years of Experience
+- Certified Professional Building Designer (CPBD)
+- Custom Design + Stock Plans
+- Serving Hattiesburg and South Mississippi
+
+About preview section:
+- Brief introduction to Stephen Mathis
+- Mention 35+ years of experience
+- Mention CPBD certification
+- Mention custom residential design, stock plans, and small commercial work
+- Include a professional headshot placeholder
+- Include a “Learn More” button linking to About page
+
+Services overview section:
+Include polished service cards for:
+- Custom Home Design
+- Stock House Plans
+- House Plan Modifications
+- Additions and Renovation Planning
+- Small Commercial Design
+
+Each card should focus on benefits, not just features.
+
+Why choose Residential Designs section:
+Create a section that explains why someone should choose Stephen instead of a generic online plan site or inexperienced designer.
+Include benefits like:
+- 35+ years of real design experience
+- Certified Professional Building Designer credentials
+- Local understanding of South Mississippi homes, lots, and lifestyles
+- Personalized attention
+- Plans designed for both beauty and buildability
+- Ability to start from scratch or adapt existing stock plans
+
+Featured plans / gallery preview:
+- Show a visually attractive grid of featured homes or plan thumbnails
+- Include placeholders for plan names and short descriptions
+- Include buttons like “View More Plans” or “Browse Projects”
+
+Process preview section:
+Briefly explain how it works:
+- Consultation
+- Discuss vision and needs
+- Design development
+- Revisions
+- Final plan delivery
+
+Testimonials section:
+- Include 3 polished testimonial placeholders
+- Make them sound realistic for homeowners who appreciated Stephen’s design skill, responsiveness, and practical ideas
+
+Final CTA section:
+- Strong closing section inviting users to start their project
+- Include phone number, email, and contact button
+
+2. ABOUT PAGE
+
+Create a polished About page that tells Stephen’s story in a professional, credible, approachable way.
+
+Include:
+- A professional bio for Stephen Mathis
+- Mention 35+ years of design experience
+- Mention CPBD certification prominently
+- Talk about his passion for thoughtful, functional, attractive design
+- Emphasize local knowledge of Hattiesburg and South Mississippi
+- Explain that he works closely with clients to create homes and spaces that fit their land, budget, and way of life
+- Mention that Residential Designs offers both fully custom design and stock plans for clients who want a faster starting point
+- Include headshot placeholder
+- Include a values section such as:
+  - Experience
+  - Personal Service
+  - Practical Creativity
+  - Regional Understanding
+  - Quality Plans
+- Include a service area section mentioning Hattiesburg and surrounding South Mississippi communities
+
+3. SERVICES PAGE
+
+Create a professional Services page with strong copy and clear layout.
+
+Include detailed sections for:
+- Custom Home Design
+  Explain that clients can work with Stephen to create a one-of-a-kind home tailored to their family, lot, style, and goals.
+
+- Stock House Plans
+  Explain that Residential Designs offers stock plans that can save time while still delivering attractive, functional homes.
+
+- House Plan Modifications
+  Explain that existing plans can be adjusted to better fit the client’s needs, whether changing square footage, room layout, porch design, garage placement, etc.
+
+- Additions and Renovation Planning
+  Explain that Stephen can help homeowners think through additions or updates that better fit the way they live.
+
+- Small Commercial Design
+  Explain that Residential Designs also offers design services for select small commercial projects in South Mississippi.
+
+- Construction Plan Preparation
+  Explain that the company prepares practical, buildable plans that help move a project from idea to construction.
+
+Each service should include:
+- Clear headline
+- 1–3 short paragraphs
+- Benefits-focused language
+- Optional supporting image placeholder
+- CTA button
+
+4. STOCK PLANS / GALLERY PAGE
+
+Create a page that can function as a stock plans or projects gallery.
+
+Include:
+- Attractive grid layout
+- Placeholder images for homes, exteriors, and floor plans
+- Each item should have:
+  - Plan/project name
+  - Short description
+  - Square footage placeholder
+  - Bedroom/Bathroom placeholder if relevant
+- Add filtering or category tabs if possible:
+  - Custom Homes
+  - Stock Plans
+  - Small Commercial
+
+Include a section that says:
+- Don’t see exactly what you want? Residential Designs can modify an existing plan or create a custom design from scratch.
+
+Add CTA buttons:
+- Ask About This Plan
+- Request Custom Design
+- Contact Stephen
+
+5. PROCESS PAGE
+
+Create a reassuring, easy-to-understand Process page for people who may be building a custom home for the first time.
+
+Suggested steps:
+- Initial Consultation
+- Review of Needs, Style, and Budget
+- Concept Development
+- Design Revisions
+- Final Plan Preparation
+
+For each step:
+- Explain what the client can expect
+- Keep the tone warm and confidence-building
+- Make the process feel organized, personal, and manageable
+
+Include a final section explaining that whether a client starts with a custom design or a stock plan, Stephen helps guide the process toward a practical final result.
+
+6. CONTACT PAGE
+
+Create a polished contact page with strong conversion focus.
+
+Include:
+- Contact headline such as “Let’s Talk About Your Project”
+- Short inviting intro paragraph
+- Contact form with fields:
+  - Name
+  - Email
+  - Phone
+  - Project Type
+  - Location
+  - Message
+- Display contact info prominently:
+  - Stephen Mathis
+  - Residential Designs
+  - stephen@residentialdesigns.com
+  - 601-264-4403
+  - Hattiesburg, Mississippi
+- Add a service area note for South Mississippi
+- Add map placeholder or regional service graphic
+- Include CTA language that makes reaching out feel easy and low-pressure
+
+COPYWRITING INSTRUCTIONS
+
+Write all website copy in a professional but approachable tone.
+The copy should feel:
+- Experienced
+- Trustworthy
+- Warm
+- Practical
+- Regionally grounded
+- Clear and easy to understand
+
+Do not make the writing sound overly corporate or overly technical.
+Avoid jargon-heavy “architect” language.
+Instead, focus on homeowner-friendly messaging.
+
+Emphasize these ideas throughout the site:
+- 35+ years of experience
+- Certified Professional Building Designer (CPBD)
+- Custom design expertise
+- Stock house plan availability
+- Local knowledge of Hattiesburg and South Mississippi
+- Homes designed for real families and practical living
+- Attractive, functional, buildable plans
+- Personalized service from an experienced professional
+
+SEO INSTRUCTIONS
+
+Naturally incorporate keywords such as:
+- custom home designer Hattiesburg MS
+- house plans Hattiesburg Mississippi
+- custom house plans South Mississippi
+- residential design Hattiesburg
+- stock house plans Mississippi
+- home designer South Mississippi
+- Certified Professional Building Designer Mississippi
+- small commercial design Hattiesburg
+
+Do this naturally without keyword stuffing.
+
+TECHNICAL / DESIGN REQUIREMENTS
+
+- Use a clean modern layout
+- Build a fully responsive website
+- Use reusable components
+- Include sticky navigation/header
+- Include polished footer
+- Add subtle hover effects and tasteful transitions
+- Use modern cards, sections, and image overlays where appropriate
+- Make all sections visually complete and production-ready
+- Use placeholder images that match upscale custom homes, modern farmhouse exteriors, floor plans, and Southern residential architecture
+- Add clear CTA buttons throughout the site
+- Include testimonial placeholders
+- Make the design feel custom and premium, not like a generic starter template
+
+NAVIGATION
+
+Main navigation should include:
+- Home
+- About
+- Services
+- Plans/Gallery
+- Process
+- Contact
+
+Footer should include:
+- Business name
+- Stephen Mathis
+- Phone
+- Email
+- Hattiesburg, MS
+- Quick links
+- Brief business summary
+
+EXTRA REQUEST
+
+Please generate:
+1. Full website structure
+2. Complete professional copy for all pages and sections
+3. Modern farmhouse-inspired styling
+4. Mobile-responsive layout
+5. Attractive placeholder images
+6. Strong call-to-action buttons throughout
+7. A polished, professional result that looks like a real local design firm website ready for launch

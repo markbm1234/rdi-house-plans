@@ -1,0 +1,280 @@
+import { Link } from "wouter";
+import { PageLayout } from "@/components/layout/PageLayout";
+import { Button } from "@/components/ui/Button";
+import { FadeIn } from "@/components/ui/FadeIn";
+import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Building } from "lucide-react";
+
+export default function Home() {
+  return (
+    <PageLayout>
+      {/* HERO SECTION */}
+      <section className="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden bg-foreground">
+        <div className="absolute inset-0 z-0">
+          {/* landing page hero modern farmhouse exterior */}
+          <img 
+            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=2000" 
+            alt="Beautiful modern farmhouse exterior" 
+            className="w-full h-full object-cover opacity-60"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-foreground via-foreground/60 to-transparent mix-blend-multiply" />
+          <div className="absolute inset-0 bg-black/30" />
+        </div>
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mt-16">
+          <FadeIn delay={0.2} direction="up">
+            <span className="inline-block py-1 px-3 rounded-full bg-primary/20 backdrop-blur-md border border-primary/30 text-white font-sans text-sm font-semibold tracking-widest uppercase mb-6">
+              Hattiesburg, Mississippi
+            </span>
+          </FadeIn>
+          <FadeIn delay={0.4} direction="up">
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-white mb-6 text-balance leading-tight shadow-black/10 text-shadow-sm">
+              Timeless Home Design, <br className="hidden md:block"/> Created for the Way You Live.
+            </h1>
+          </FadeIn>
+          <FadeIn delay={0.6} direction="up">
+            <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-10 text-pretty font-sans leading-relaxed">
+              Residential Designs helps families and property owners across South Mississippi create custom homes, stock plan solutions, and practical design plans tailored to their land, lifestyle, and goals.
+            </p>
+          </FadeIn>
+          <FadeIn delay={0.8} direction="up" className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link href="/contact">
+              <Button size="lg" className="w-full sm:w-auto shadow-xl">
+                Request a Consultation
+              </Button>
+            </Link>
+            <Link href="/plans">
+              <Button size="lg" variant="outline" className="w-full sm:w-auto bg-white/5 backdrop-blur-sm border-white/40 text-white hover:bg-white hover:text-foreground">
+                View Our Plans
+              </Button>
+            </Link>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* TRUST BADGES */}
+      <section className="bg-primary py-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x divide-primary-foreground/20">
+            <div className="flex flex-col items-center justify-center p-2">
+              <span className="text-3xl font-display font-bold text-accent mb-1">35+</span>
+              <span className="text-sm text-primary-foreground font-medium uppercase tracking-wider">Years Experience</span>
+            </div>
+            <div className="flex flex-col items-center justify-center p-2">
+              <span className="text-xl md:text-2xl font-display font-bold text-accent mb-1">CPBD</span>
+              <span className="text-sm text-primary-foreground font-medium uppercase tracking-wider">Certified Designer</span>
+            </div>
+            <div className="flex flex-col items-center justify-center p-2">
+              <span className="text-xl md:text-2xl font-display font-bold text-accent mb-1">Custom & Stock</span>
+              <span className="text-sm text-primary-foreground font-medium uppercase tracking-wider">House Plans</span>
+            </div>
+            <div className="flex flex-col items-center justify-center p-2">
+              <span className="text-xl md:text-2xl font-display font-bold text-accent mb-1">South MS</span>
+              <span className="text-sm text-primary-foreground font-medium uppercase tracking-wider">Local Expertise</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ABOUT PREVIEW */}
+      <section className="py-24 bg-background relative">
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-secondary/50 rounded-l-[100px] hidden lg:block -z-10" />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <FadeIn direction="right">
+              <div className="relative">
+                <div className="absolute -inset-4 bg-accent/10 rounded-2xl transform -rotate-3 -z-10" />
+                {/* architect drafting desk plans */}
+                <img 
+                  src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=1000" 
+                  alt="Stephen Mathis drafting plans" 
+                  className="rounded-2xl shadow-2xl object-cover h-[500px] w-full"
+                />
+              </div>
+            </FadeIn>
+            <FadeIn direction="left">
+              <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-3">About The Designer</h2>
+              <h3 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-6">Experience You Can Build On</h3>
+              <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
+                Led by Stephen Mathis, CPBD, Residential Designs brings over three decades of practical, hands-on experience to every project. We don't just draw pretty pictures; we create buildable, efficient plans that respect your budget and lifestyle.
+              </p>
+              <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
+                Whether you're starting with a blank sheet of paper or want to modify an existing layout, we provide the personal attention required to make your dream home a reality.
+              </p>
+              <Link href="/about">
+                <Button variant="outline" className="group">
+                  Meet Stephen <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                </Button>
+              </Link>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
+
+      {/* SERVICES GRID */}
+      <section className="py-24 bg-secondary">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <FadeIn>
+              <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-3">Our Services</h2>
+              <h3 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-6">Everything You Need to Build</h3>
+              <p className="text-muted-foreground text-lg">From initial concepts to final construction documents, we offer comprehensive design services for your next project.</p>
+            </FadeIn>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              { title: "Custom Home Design", desc: "One-of-a-kind homes tailored to your family, lot, and lifestyle.", icon: PenTool },
+              { title: "Stock House Plans", desc: "Beautiful, functional pre-designed plans that save time and money.", icon: HomeIcon },
+              { title: "Plan Modifications", desc: "Adjust any existing plan to better fit your specific needs.", icon: Crown },
+              { title: "Additions & Renovations", desc: "Seamlessly blend new spaces into your existing home.", icon: Building },
+              { title: "Small Commercial", desc: "Design for select small commercial projects in South MS.", icon: DraftingCompass },
+              { title: "Construction Plans", desc: "Practical, buildable documents ready for permitting and builders.", icon: CheckCircle2 },
+            ].map((service, i) => (
+              <FadeIn key={i} delay={i * 0.1} direction="up">
+                <div className="bg-card p-8 rounded-2xl shadow-sm border border-border/50 hover-lift h-full flex flex-col">
+                  <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6 text-primary">
+                    <service.icon className="w-6 h-6" />
+                  </div>
+                  <h4 className="text-xl font-display font-bold mb-3">{service.title}</h4>
+                  <p className="text-muted-foreground flex-grow">{service.desc}</p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+          
+          <div className="mt-16 text-center">
+            <Link href="/services">
+              <Button>View Service Details</Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* FEATURED PLANS */}
+      <section className="py-24 bg-background">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+            <FadeIn>
+              <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-3">Portfolio</h2>
+              <h3 className="text-4xl md:text-5xl font-display font-bold text-foreground">Featured Home Plans</h3>
+            </FadeIn>
+            <FadeIn delay={0.2}>
+              <Link href="/plans">
+                <Button variant="ghost" className="group">
+                  View All Plans <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                </Button>
+              </Link>
+            </FadeIn>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <FadeIn delay={0.1} direction="up">
+              <Link href="/plans">
+                <div className="group cursor-pointer">
+                  <div className="overflow-hidden rounded-2xl mb-4 relative aspect-[4/3]">
+                    {/* modern farmhouse southern style home exterior */}
+                    <img 
+                      src="https://pixabay.com/get/g5952f4e6d442f00b06b4fb1eee70d3d4b6f4b76cb5f24538b94cc8e1d64790c5003014b558ab71587ee16cf7a3b0ef7d22cfa91d4721ac1c3956937d291bf33f_1280.jpg" 
+                      alt="The Magnolia Plan" 
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-primary uppercase tracking-wider">
+                      Stock Plan
+                    </div>
+                  </div>
+                  <h4 className="text-2xl font-display font-bold mb-2 group-hover:text-primary transition-colors">The Magnolia</h4>
+                  <p className="text-muted-foreground">2,200 sq ft • 3 Bed • 2 Bath • Classic Southern Farmhouse</p>
+                </div>
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.2} direction="up">
+              <Link href="/plans">
+                <div className="group cursor-pointer">
+                  <div className="overflow-hidden rounded-2xl mb-4 relative aspect-[4/3]">
+                    {/* luxury custom home exterior sunset */}
+                    <img 
+                      src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1000" 
+                      alt="The Cypress Ridge Plan" 
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">
+                      Custom Home
+                    </div>
+                  </div>
+                  <h4 className="text-2xl font-display font-bold mb-2 group-hover:text-primary transition-colors">The Cypress Ridge</h4>
+                  <p className="text-muted-foreground">2,850 sq ft • 4 Bed • 3 Bath • Open Concept Living</p>
+                </div>
+              </Link>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
+
+      {/* TESTIMONIALS */}
+      <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
+        {/* Decorative background element */}
+        <div className="absolute -top-24 -right-24 w-96 h-96 bg-white opacity-5 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-0 left-0 w-full h-full bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjEiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4xIi8+PC9zdmc+')] opacity-20"></div>
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="text-center mb-16">
+            <FadeIn>
+              <h2 className="text-accent font-bold tracking-widest uppercase text-sm mb-3">Client Stories</h2>
+              <h3 className="text-4xl md:text-5xl font-display font-bold">What Our Clients Say</h3>
+            </FadeIn>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                text: "Stephen took our jumbled ideas and turned them into a home we absolutely love. His experience shows in every detail — from the layout to the little things we never would have thought of.",
+                author: "Mark & Jennifer T.",
+                location: "Hattiesburg, MS"
+              },
+              {
+                text: "We started with a stock plan and Stephen modified it to fit our lot and the way we live. What could have been stressful was actually enjoyable. We'd recommend him to anyone.",
+                author: "David & Lisa C.",
+                location: "Petal, MS"
+              },
+              {
+                text: "As someone building their first custom home, I was nervous. Stephen walked us through every step with patience and expertise. The finished plans were beautiful and our builder had zero complaints.",
+                author: "Sarah M.",
+                location: "Hattiesburg, MS"
+              }
+            ].map((testimonial, i) => (
+              <FadeIn key={i} delay={i * 0.15} direction="up">
+                <div className="bg-primary-foreground/10 backdrop-blur-sm p-8 rounded-2xl border border-white/10 h-full flex flex-col relative">
+                  <div className="text-accent text-6xl font-display absolute top-4 left-6 opacity-30">"</div>
+                  <p className="text-lg mb-8 relative z-10 font-sans leading-relaxed italic flex-grow">
+                    {testimonial.text}
+                  </p>
+                  <div>
+                    <p className="font-bold text-white">{testimonial.author}</p>
+                    <p className="text-white/60 text-sm">{testimonial.location}</p>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-24 bg-background">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <FadeIn>
+            <h2 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-6">Ready to Start Your Project?</h2>
+            <p className="text-xl text-muted-foreground mb-10 max-w-2xl mx-auto">
+              Whether you have land purchased and a scrapbook of ideas, or you're just starting to think about building, we'd love to hear from you.
+            </p>
+            <Link href="/contact">
+              <Button size="lg" className="text-lg px-10 h-16 shadow-xl shadow-primary/20">
+                Let's Talk About Your Project
+              </Button>
+            </Link>
+          </FadeIn>
+        </div>
+      </section>
+    </PageLayout>
+  );
+}

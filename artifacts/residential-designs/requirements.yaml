@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For page transitions, scroll animations, and premium micro-interactions"
+  "react-hook-form": "For robust contact form state management"
+  "@hookform/resolvers": "For Zod validation integration with forms"
+  "zod": "For schema validation on the contact form"
+  "clsx": "For conditional class name joining"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/residential-designs/public/images/logo-mark.png"
+    description: "A minimal, elegant architectural logo mark. A stylized compass and roofline interlocking. Thin lines, warm dark green (hex #39604f) on a transparent background. High-end, premium aesthetic."
+    aspect_ratio: "1:1"
+  - path: "artifacts/residential-designs/public/images/blueprint-texture.png"
+    description: "Very subtle background texture of architectural blueprints and drafting lines in light warm grey. Low opacity, clean, minimal, suitable for placing behind text on a website."
+    aspect_ratio: "16:9"
+
+notes:
+  - Contact form submits a POST to /api/contact which is mocked/unimplemented but handles the mutation state.
+  - Using Unsplash for realistic architectural photography as AI often struggles with physically accurate building structures.
+  - Design direction leans heavily into "Southern Modern Farmhouse" - lots of negative space, elegant serif typography, and warm earthy tones.

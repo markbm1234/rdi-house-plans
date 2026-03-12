@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Residential Designs"
+version = "1.0.0"
+id = "artifacts/residential-designs"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 20519
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/residential-designs run dev"
+
+[services.env]
+PORT = "20519"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/residential-designs", "run", "build"]
+publicDir = "artifacts/residential-designs/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
