@@ -1,53 +1,198 @@
 import { Link } from "wouter";
+import { useState } from "react";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/ui/FadeIn";
-import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Building } from "lucide-react";
+import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Building, Send, CheckCircle } from "lucide-react";
 
 export default function Home() {
+  const [formData, setFormData] = useState({
+    firstName: "", lastName: "", phone: "", email: "", vision: ""
+  });
+  const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState("");
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData(prev => ({ ...prev, [e.target.name]: e.target.value }));
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitting(true);
+    setError("");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: `${formData.firstName} ${formData.lastName}`.trim(),
+          email: formData.email,
+          phone: formData.phone,
+          message: formData.vision,
+          projectType: "New Home",
+        }),
+      });
+      if (res.ok) {
+        setSubmitted(true);
+      } else {
+        setError("Something went wrong. Please call us directly at 601-264-4403.");
+      }
+    } catch {
+      setError("Something went wrong. Please call us directly at 601-264-4403.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
   return (
     <PageLayout>
       {/* HERO SECTION */}
-      <section className="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden bg-foreground">
+      <section className="relative min-h-[92vh] flex items-center overflow-hidden bg-foreground">
         <div className="absolute inset-0 z-0">
-          {/* landing page hero modern farmhouse exterior */}
           <img 
             src="/images/hero-home.jpg" 
             alt="Beautiful modern farmhouse exterior" 
-            className="w-full h-full object-cover opacity-60"
+            className="w-full h-full object-cover opacity-50"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-foreground via-foreground/60 to-transparent mix-blend-multiply" />
-          <div className="absolute inset-0 bg-black/30" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/30" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mt-16">
-          <FadeIn delay={0.2} direction="up">
-            <span className="inline-block py-1 px-3 rounded-full bg-primary/20 backdrop-blur-md border border-primary/30 text-white font-sans text-sm font-semibold tracking-widest uppercase mb-6">
-              Hattiesburg, Mississippi
-            </span>
-          </FadeIn>
-          <FadeIn delay={0.4} direction="up">
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-white mb-6 text-balance leading-tight shadow-black/10 text-shadow-sm">
-              Timeless Home Design, <br className="hidden md:block"/> Created for the Way You Live.
-            </h1>
-          </FadeIn>
-          <FadeIn delay={0.6} direction="up">
-            <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-10 text-pretty font-sans leading-relaxed">
-              Residential Designs helps families and property owners across South Mississippi create custom homes, stock plan solutions, and practical design plans tailored to their land, lifestyle, and goals.
-            </p>
-          </FadeIn>
-          <FadeIn delay={0.8} direction="up" className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/contact">
-              <Button size="lg" className="w-full sm:w-auto shadow-xl">
-                Request a Consultation
-              </Button>
-            </Link>
-            <Link href="/plans">
-              <Button size="lg" variant="outline" className="w-full sm:w-auto bg-white/5 backdrop-blur-sm border-white/40 text-white hover:bg-white hover:text-foreground">
-                View Our Plans
-              </Button>
-            </Link>
-          </FadeIn>
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-28 lg:py-32">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+            {/* LEFT — Headline & Copy */}
+            <div>
+              <FadeIn delay={0.1} direction="up">
+                <span className="inline-block py-1 px-3 rounded-full bg-primary/30 backdrop-blur-md border border-primary/40 text-white font-sans text-xs font-bold tracking-widest uppercase mb-6">
+                  Hattiesburg, Mississippi
+                </span>
+              </FadeIn>
+              <FadeIn delay={0.25} direction="up">
+                <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6 leading-tight">
+                  Timeless Home Design, Created for the Way You Live.
+                </h1>
+              </FadeIn>
+              <FadeIn delay={0.4} direction="up">
+                <p className="text-base md:text-lg text-white/85 mb-8 font-sans leading-relaxed max-w-xl">
+                  Residential Designs helps families across Hattiesburg and South Mississippi create custom homes and practical plan solutions tailored to their land, lifestyle, and goals.
+                </p>
+              </FadeIn>
+              <FadeIn delay={0.55} direction="up">
+                <div className="flex flex-wrap gap-4 text-sm text-white/70 font-sans">
+                  {["35+ Years of Experience", "CPBD Certified", "Custom & Stock Plans"].map(t => (
+                    <span key={t} className="flex items-center gap-1.5">
+                      <CheckCircle className="w-4 h-4 text-accent shrink-0" /> {t}
+                    </span>
+                  ))}
+                </div>
+              </FadeIn>
+            </div>
+
+            {/* RIGHT — Contact Form */}
+            <FadeIn delay={0.3} direction="left">
+              <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 md:p-8 shadow-2xl">
+                {submitted ? (
+                  <div className="text-center py-8">
+                    <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <CheckCircle className="w-8 h-8 text-accent" />
+                    </div>
+                    <h3 className="text-2xl font-display font-bold text-white mb-2">Thank You!</h3>
+                    <p className="text-white/80 font-sans">Stephen will be in touch with you shortly. We look forward to hearing about your project.</p>
+                    <p className="text-white/60 text-sm mt-4 font-sans">Or call us now: <a href="tel:6012644403" className="text-accent font-semibold hover:underline">601-264-4403</a></p>
+                  </div>
+                ) : (
+                  <>
+                    <div className="mb-5">
+                      <h2 className="text-xl font-display font-bold text-white mb-1">Get Started Today</h2>
+                      <p className="text-white/70 text-sm font-sans">Tell us about your project — no obligation.</p>
+                    </div>
+
+                    <form onSubmit={handleSubmit} className="space-y-4">
+                      <div className="grid grid-cols-2 gap-3">
+                        <div>
+                          <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">First Name</label>
+                          <input
+                            type="text"
+                            name="firstName"
+                            value={formData.firstName}
+                            onChange={handleChange}
+                            required
+                            placeholder="James"
+                            className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all"
+                          />
+                        </div>
+                        <div>
+                          <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">Last Name</label>
+                          <input
+                            type="text"
+                            name="lastName"
+                            value={formData.lastName}
+                            onChange={handleChange}
+                            required
+                            placeholder="Smith"
+                            className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all"
+                          />
+                        </div>
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">Phone Number</label>
+                        <input
+                          type="tel"
+                          name="phone"
+                          value={formData.phone}
+                          onChange={handleChange}
+                          placeholder="(601) 555-0123"
+                          className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all"
+                        />
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">Email Address</label>
+                        <input
+                          type="email"
+                          name="email"
+                          value={formData.email}
+                          onChange={handleChange}
+                          required
+                          placeholder="james@example.com"
+                          className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all"
+                        />
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">What Are You Looking For in Your New Home?</label>
+                        <textarea
+                          name="vision"
+                          value={formData.vision}
+                          onChange={handleChange}
+                          rows={3}
+                          placeholder="Tell us about your dream home — style, size, must-haves, location..."
+                          className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all resize-none"
+                        />
+                      </div>
+
+                      {error && <p className="text-red-300 text-sm font-sans">{error}</p>}
+
+                      <button
+                        type="submit"
+                        disabled={submitting}
+                        className="w-full flex items-center justify-center gap-2 bg-accent hover:bg-accent/90 disabled:opacity-60 text-white font-bold py-3 px-6 rounded-lg text-sm uppercase tracking-wider font-sans transition-all shadow-lg hover:shadow-accent/30 hover:shadow-xl"
+                      >
+                        {submitting ? "Sending..." : (<><Send className="w-4 h-4" /> Send My Information</>)}
+                      </button>
+
+                      <p className="text-white/50 text-xs text-center font-sans">
+                        Or call Stephen directly: <a href="tel:6012644403" className="text-white/70 hover:text-accent transition-colors font-semibold">601-264-4403</a>
+                      </p>
+                    </form>
+                  </>
+                )}
+              </div>
+            </FadeIn>
+          </div>
         </div>
       </section>
 
