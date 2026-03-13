@@ -1,6 +1,6 @@
 import { PageLayout } from "@/components/layout/PageLayout";
 import { FadeIn } from "@/components/ui/FadeIn";
-import { Award, Heart, Lightbulb, MapPin, Ruler } from "lucide-react";
+import { Award, Heart, Lightbulb, MapPin, Ruler, MessageCircle } from "lucide-react";
 
 export default function About() {
   return (
@@ -87,6 +87,7 @@ export default function About() {
               { icon: Lightbulb, title: "Practical Creativity", desc: "We design beautiful spaces that are actually buildable and cost-effective. Creativity grounded in reality." },
               { icon: MapPin, title: "Regional Understanding", desc: "We know South Mississippi — the climate, the soil, the styles, and what local builders expect to see on a plan." },
               { icon: Ruler, title: "Quality Plans", desc: "Our construction documents are thorough and precise. Clear plans mean fewer questions, fewer mistakes, and a smoother build." },
+              { icon: MessageCircle, title: "Clear Communication", desc: "Home design should never feel confusing or overwhelming. We explain ideas clearly, listen carefully, and make sure you understand every step of the design process." },
             ].map((value, i) => (
               <FadeIn key={i} delay={i * 0.1} direction="up">
                 <div className="bg-primary-foreground/5 p-8 rounded-2xl border border-white/10 hover:bg-primary-foreground/10 transition-colors h-full">
