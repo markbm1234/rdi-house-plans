@@ -3,7 +3,7 @@ import { useState } from "react";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/ui/FadeIn";
-import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Send, CheckCircle } from "lucide-react";
+import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Send, CheckCircle, MapPin } from "lucide-react";
 
 export default function Home() {
   const [formData, setFormData] = useState({
@@ -287,6 +287,7 @@ export default function Home() {
               { title: "Plan Modifications", desc: "Adjust any existing plan to better fit your specific needs.", icon: Crown },
               { title: "Small Commercial", desc: "Design for select small commercial projects in South MS.", icon: DraftingCompass },
               { title: "Construction Plans", desc: "Practical, buildable documents ready for permitting and builders.", icon: CheckCircle2 },
+              { title: "Site Planning", desc: "We help evaluate your lot, layout options, and how the home should sit on the property for the best function, views, and buildability.", icon: MapPin },
             ].map((service, i) => (
               <FadeIn key={i} delay={i * 0.1} direction="up">
                 <div className="bg-card p-8 rounded-2xl shadow-sm border border-border/50 hover-lift h-full flex flex-col">
