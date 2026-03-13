@@ -1,0 +1,109 @@
+ok i want you to update the images being used for the plans gallery page... i will give you the image, plan id, plan name, sq ft, beds, baths, and link to view details
+
+HPG-1600C
+The Pine Forrest
+1,600 sq ft
+3 beds
+2 baths
+
+image: https://houseplangallery.com/cdn/shop/products/hpg-1600c-1-the-pine-forrest-645563_1024x1024@2x.jpg?v=1629914409
+
+link to view plan:
+https://houseplangallery.com/products/hpg-1600c-1
+
+----------
+
+HPG-1817
+The Shenandoah
+1,817 sq ft
+3 beds
+2 baths
+
+image: https://houseplangallery.com/cdn/shop/products/hpg-1817-1-the-shenandoah-283666_1024x1024@2x.jpg?v=1629914510
+
+link to view plan:
+https://houseplangallery.com/products/hpg-1817-1
+
+----------
+
+
+HPG-1020B
+The Hillside Creek
+1,020 sq ft
+2 beds
+2 baths
+
+image: https://houseplangallery.com/cdn/shop/products/hpg-1020b-1-the-woodstream-229811_1024x1024@2x.jpg?v=1698390662
+
+link to view plan:
+https://houseplangallery.com/products/hpg-1020b-1
+
+----------
+
+
+HPG-1800-9B
+The Dunham
+1,800 sq ft
+3 beds
+2.5 baths
+
+image: https://houseplangallery.com/cdn/shop/files/hpg-18009b-1-the-dunham-237791_1024x1024@2x.jpg?v=1712649725
+
+link to view plan:
+https://houseplangallery.com/products/hpg-18009b-1
+
+----------
+
+HPG-2107N
+The Moss Creek Hollow
+2,107 sq ft
+3 beds
+2.5 baths
+
+image: https://houseplangallery.com/cdn/shop/files/hpg-2107n-1-the-moss-creek-hollow-2312198_1024x1024@2x.png?v=1755031148
+
+link to view plan:
+https://houseplangallery.com/products/hpg-2107n-1
+
+----------
+
+
+HPG-2755N
+The Bramblewick
+2,755 sq ft
+4 beds
+3.5 baths
+
+image: https://houseplangallery.com/cdn/shop/files/hpg-2755n-1-the-bramblewick-8326713_1024x1024@2x.jpg?v=1771384088
+
+link to view plan:
+https://houseplangallery.com/products/hpg-2755n-1
+
+----------
+
+HPG-2402N
+The Windlass Grove
+2,402 sq ft
+4 beds
+3.5 baths
+
+image: https://houseplangallery.com/cdn/shop/files/hpg-2402n-1-the-windlass-grove-2936479_1024x1024@2x.jpg?v=1771384087
+
+link to view plan:
+https://houseplangallery.com/products/hpg-2402n-1
+
+----------
+
+
+HPG-20213N
+The Palmetto Bend
+2,021 sq ft
+3 beds
+2.5 baths
+
+image: https://houseplangallery.com/cdn/shop/files/hpg-20213n-1-the-palmetto-bend-8454822_1024x1024@2x.jpg?v=1771384091
+
+link to view plan:
+https://houseplangallery.com/products/hpg-20213n-1
+
+----------
