@@ -178,8 +178,13 @@ export default function Plans() {
                       </div>
                     </div>
                     
-                    <a href={plan.link} target="_blank" rel="noopener noreferrer" className="w-full">
-                      <Button variant="outline" className="w-full">View Plan Details</Button>
+                    <a
+                      href={plan.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full inline-flex items-center justify-center rounded-lg border-2 border-primary text-primary font-semibold px-6 py-3 text-sm hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+                    >
+                      View Plan Details
                     </a>
                   </div>
                 </div>
