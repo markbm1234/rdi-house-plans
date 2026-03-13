@@ -8,99 +8,97 @@ import { cn } from "@/lib/utils";
 const PLANS = [
   {
     id: 1,
-    name: "The Magnolia",
-    sqft: "2,200",
+    planId: "HPG-1600C",
+    name: "The Pine Forrest",
+    sqft: "1,600",
     beds: 3,
     baths: 2,
-    type: "Stock Plan",
-    style: "Classic Southern Farmhouse",
-    image: "/images/plan-magnolia.jpg",
-    category: "stock"
+    image: "/images/hpg-1600c.jpg",
+    link: "https://houseplangallery.com/products/hpg-1600c-1",
+    category: "stock",
   },
   {
     id: 2,
-    name: "The Cypress Ridge",
-    sqft: "2,850",
-    beds: 4,
-    baths: 3,
-    type: "Custom Home",
-    style: "Modern Transitional",
-    image: "/images/plan-cypress.jpg",
-    category: "custom"
+    planId: "HPG-1817",
+    name: "The Shenandoah",
+    sqft: "1,817",
+    beds: 3,
+    baths: 2,
+    image: "/images/hpg-1817.jpg",
+    link: "https://houseplangallery.com/products/hpg-1817-1",
+    category: "stock",
   },
   {
     id: 3,
-    name: "The Camellia",
-    sqft: "1,650",
-    beds: 3,
+    planId: "HPG-1020B",
+    name: "The Hillside Creek",
+    sqft: "1,020",
+    beds: 2,
     baths: 2,
-    type: "Stock Plan",
-    style: "Cottage Style",
-    image: "/images/plan-camellia.jpg",
-    category: "stock"
+    image: "/images/hpg-1020b.jpg",
+    link: "https://houseplangallery.com/products/hpg-1020b-1",
+    category: "stock",
   },
   {
     id: 4,
-    name: "The Longleaf",
-    sqft: "3,400",
-    beds: 4,
-    baths: 3.5,
-    type: "Custom Home",
-    style: "Modern Farmhouse",
-    image: "/images/hero-home.jpg",
-    category: "custom"
+    planId: "HPG-1800-9B",
+    name: "The Dunham",
+    sqft: "1,800",
+    beds: 3,
+    baths: 2.5,
+    image: "/images/hpg-18009b.jpg",
+    link: "https://houseplangallery.com/products/hpg-18009b-1",
+    category: "stock",
   },
   {
     id: 5,
-    name: "Hattiesburg Craftsman",
-    sqft: "2,100",
+    planId: "HPG-2107N",
+    name: "The Moss Creek Hollow",
+    sqft: "2,107",
     beds: 3,
-    baths: 2,
-    type: "Stock Plan",
-    style: "Craftsman",
-    image: "/images/plan-craftsman.jpg",
-    category: "stock"
+    baths: 2.5,
+    image: "/images/hpg-2107n.png",
+    link: "https://houseplangallery.com/products/hpg-2107n-1",
+    category: "stock",
   },
   {
     id: 6,
-    name: "Pine Belt Office",
-    sqft: "2,400",
-    beds: 0,
-    baths: 2,
-    type: "Small Commercial",
-    style: "Professional Office",
-    image: "/images/plan-commercial.jpg",
-    category: "commercial"
+    planId: "HPG-2755N",
+    name: "The Bramblewick",
+    sqft: "2,755",
+    beds: 4,
+    baths: 3.5,
+    image: "/images/hpg-2755n.jpg",
+    link: "https://houseplangallery.com/products/hpg-2755n-1",
+    category: "stock",
   },
   {
     id: 7,
-    name: "The Pecan Grove",
-    sqft: "2,600",
+    planId: "HPG-2402N",
+    name: "The Windlass Grove",
+    sqft: "2,402",
     beds: 4,
-    baths: 2.5,
-    type: "Custom Home",
-    style: "Traditional Southern",
-    image: "/images/plan-pecan.jpg",
-    category: "custom"
+    baths: 3.5,
+    image: "/images/hpg-2402n.jpg",
+    link: "https://houseplangallery.com/products/hpg-2402n-1",
+    category: "stock",
   },
   {
     id: 8,
-    name: "The Azalea Cottage",
-    sqft: "1,800",
+    planId: "HPG-20213N",
+    name: "The Palmetto Bend",
+    sqft: "2,021",
     beds: 3,
-    baths: 2,
-    type: "Stock Plan",
-    style: "Charming Details",
-    image: "/images/plan-azalea.jpg",
-    category: "stock"
-  }
+    baths: 2.5,
+    image: "/images/hpg-20213n.jpg",
+    link: "https://houseplangallery.com/products/hpg-20213n-1",
+    category: "stock",
+  },
 ];
 
 const CATEGORIES = [
   { id: "all", label: "All Plans" },
-  { id: "custom", label: "Custom Homes" },
   { id: "stock", label: "Stock Plans" },
-  { id: "commercial", label: "Small Commercial" },
 ];
 
 export default function Plans() {
@@ -158,12 +156,12 @@ export default function Plans() {
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                     <div className="absolute top-4 right-4 bg-background/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-foreground shadow-sm">
-                      {plan.type}
+                      {plan.planId}
                     </div>
                   </div>
                   <div className="p-6 flex flex-col flex-grow">
                     <h3 className="font-display text-2xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">{plan.name}</h3>
-                    <p className="text-primary font-medium mb-4 text-sm">{plan.style}</p>
+                    <p className="text-primary font-medium mb-4 text-sm">{plan.planId}</p>
                     
                     <div className="grid grid-cols-3 gap-4 mb-6 border-y border-border py-4 mt-auto">
                       <div className="text-center">
@@ -171,7 +169,7 @@ export default function Plans() {
                         <p className="text-xs text-muted-foreground uppercase tracking-wider">Sq Ft</p>
                       </div>
                       <div className="text-center border-l border-border">
-                        <p className="text-2xl font-bold text-foreground">{plan.beds || "-"}</p>
+                        <p className="text-2xl font-bold text-foreground">{plan.beds}</p>
                         <p className="text-xs text-muted-foreground uppercase tracking-wider">Beds</p>
                       </div>
                       <div className="text-center border-l border-border">
@@ -180,9 +178,9 @@ export default function Plans() {
                       </div>
                     </div>
                     
-                    <Link href="/contact" className="w-full">
-                      <Button variant="outline" className="w-full">Inquire About Plan</Button>
-                    </Link>
+                    <a href={plan.link} target="_blank" rel="noopener noreferrer" className="w-full">
+                      <Button variant="outline" className="w-full">View Plan Details</Button>
+                    </a>
                   </div>
                 </div>
               </FadeIn>
