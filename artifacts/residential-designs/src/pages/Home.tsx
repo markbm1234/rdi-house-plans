@@ -116,10 +116,10 @@ export default function Home() {
               </FadeIn>
               <FadeIn delay={0.4} direction="up">
                 <p className="text-base md:text-lg text-white/85 mb-3 font-sans leading-relaxed max-w-xl">
-                  Residential Designs works with families, property owners, and builders across Hattiesburg and South Mississippi to create practical, well-designed homes that fit your lot, your budget, and the way you actually live.
+                  Residential Designs works with families, property owners, and builders across Hattiesburg and South Mississippi to create practical homes that fit your lot, your budget, and the way you actually live.
                 </p>
                 <p className="text-sm md:text-base text-white/70 mb-5 font-sans leading-relaxed max-w-xl">
-                  With more than 35 years of experience, Stephen Mathis, CPBD, designs custom homes and stock house plans that are both attractive and buildable. Whether you're building in Hattiesburg, Petal, Oak Grove, Sumrall, or elsewhere in the Pine Belt, our plans are created to work smoothly with local builders, permitting offices, and real-world construction.
+                  With more than 35 years of experience, Stephen Mathis, CPBD designs custom homes and stock plans that are both attractive and buildable. Our plans are created to work smoothly with local builders, permitting offices, and real-world construction.
                 </p>
               </FadeIn>
               <FadeIn delay={0.55} direction="up">
