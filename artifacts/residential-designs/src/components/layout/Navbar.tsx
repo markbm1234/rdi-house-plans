@@ -47,7 +47,7 @@ export function Navbar() {
               alt="Residential Designs Logo" 
               className={cn(
                 "transition-all duration-300 group-hover:scale-105",
-                isScrolled ? "h-10 w-10" : "h-12 w-12"
+                isScrolled ? "h-10 w-auto" : "h-12 w-auto"
               )}
             />
             <div className="flex flex-col">
