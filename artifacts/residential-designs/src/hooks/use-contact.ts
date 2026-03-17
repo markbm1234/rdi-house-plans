@@ -15,17 +15,16 @@ export type ContactInput = z.infer<typeof contactSchema>;
 export function useSubmitContact() {
   return useMutation({
     mutationFn: async (data: ContactInput) => {
-      // Simulate API call delay
-      await new Promise(resolve => setTimeout(resolve, 1500));
-      
-      // Since this is a static marketing site with no real backend yet,
-      // we'll mock a successful response. In production, this would be:
-      // const res = await fetch('/api/contact', { method: 'POST', body: JSON.stringify(data) });
-      // if (!res.ok) throw new Error('Failed to submit');
-      // return res.json();
-      
-      console.log("Form submitted to mock API:", data);
-      return { success: true, message: "Message sent successfully" };
-    }
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...data, source: "contact-page" }),
+      });
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err?.error ?? "Failed to submit. Please call us at 601-264-4403.");
+      }
+      return res.json();
+    },
   });
 }

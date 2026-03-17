@@ -1,6 +1,7 @@
 import { PageLayout } from "@/components/layout/PageLayout";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { Button } from "@/components/ui/Button";
+import { SEOHead } from "@/components/SEOHead";
 import { Link } from "wouter";
 
 export default function Services() {
@@ -41,6 +42,10 @@ export default function Services() {
 
   return (
     <PageLayout>
+      <SEOHead
+        title="Home Design Services | Custom Plans, Modifications & More | Residential Designs"
+        description="Residential Designs offers custom home design, stock house plans, plan modifications, construction documents, and small commercial design across Hattiesburg and South Mississippi."
+      />
       <section className="bg-secondary py-20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <FadeIn>

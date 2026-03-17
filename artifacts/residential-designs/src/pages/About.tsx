@@ -1,10 +1,15 @@
 import { PageLayout } from "@/components/layout/PageLayout";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { SEOHead } from "@/components/SEOHead";
 import { Award, Heart, Lightbulb, MapPin, Ruler, MessageCircle } from "lucide-react";
 
 export default function About() {
   return (
     <PageLayout>
+      <SEOHead
+        title="About Stephen Mathis, CPBD | Residential Designs | Hattiesburg, MS"
+        description="Stephen Mathis, Certified Professional Building Designer, has served South Mississippi families for over 35 years. Learn about his approach, credentials, and design philosophy."
+      />
       {/* Header */}
       <section className="bg-secondary py-20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

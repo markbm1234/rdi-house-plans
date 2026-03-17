@@ -1,6 +1,7 @@
 import { PageLayout } from "@/components/layout/PageLayout";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { Button } from "@/components/ui/Button";
+import { SEOHead } from "@/components/SEOHead";
 import { Link } from "wouter";
 
 const STEPS = [
@@ -29,6 +30,10 @@ const STEPS = [
 export default function Process() {
   return (
     <PageLayout>
+      <SEOHead
+        title="Our Home Design Process | Consultation to Construction Plans | Residential Designs"
+        description="Learn how Residential Designs works with clients from first conversation to final construction documents. A clear, practical process designed for South Mississippi families."
+      />
       <section className="bg-foreground py-24 relative overflow-hidden">
         {/* Architect blueprint subtle texture background */}
         <div 

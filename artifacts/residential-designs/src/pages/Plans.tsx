@@ -1,4 +1,5 @@
 import { PageLayout } from "@/components/layout/PageLayout";
+import { SEOHead } from "@/components/SEOHead";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { Button } from "@/components/ui/Button";
 import { useState } from "react";
@@ -110,6 +111,10 @@ export default function Plans() {
 
   return (
     <PageLayout>
+      <SEOHead
+        title="House Plans | Stock Home Plans for South Mississippi | Residential Designs"
+        description="Browse stock house plans from Residential Designs — practical, well-proportioned homes designed for South Mississippi. Modify any plan to fit your lot, budget, or style."
+      />
       <section className="bg-secondary py-20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <FadeIn>

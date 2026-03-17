@@ -1,0 +1,95 @@
+Technical recommendations
+
+A few practical notes from the code:
+
+1. Contact logic needs consolidation
+
+Homepage uses direct fetch("/api/contact"), while Contact page uses mock useSubmitContact. Make one shared real implementation.
+
+2. Build/deployment setup is Replit-specific
+
+The Vite config currently depends on environment variables like PORT and BASE_PATH, plus Replit-specific plugins and workspace packages. That is fine if it stays on Replit, but it is not portable as-is.
+
+If you ever want to deploy elsewhere, this will need cleanup.
+
+3. SEO/head management is missing
+
+You should add page-level head management. At minimum:
+
+title
+
+meta description
+
+canonical
+
+social preview metadata
+
+4. Accessibility pass needed
+
+I did not do a full accessibility audit, but likely improvements include:
+
+focus states
+
+nav/menu keyboard behavior
+
+contrast in some translucent form areas
+
+form labels / error messaging consistency
+
+5. Analytics/event tracking
+
+Add tracking for:
+
+hero form submit
+
+contact page form submit
+
+phone clicks
+
+email clicks
+
+outbound plan clicks
+
+This is important so Stephen can see what is actually working.
+
+=========Contact experience is inconsistent
+
+This is important.
+
+The homepage hero form submits to /api/contact.
+
+But the full Contact page uses use-contact.ts, which is currently a mock mutation with a fake delay and console log.
+
+That means the site has two different contact submission patterns, and one of them is not real.
+
+That needs to be unified immediately.
+
+Best approach:
+
+use one shared contact hook
+
+connect both forms to the same backend endpoint
+
+add success tracking
+
+add basic spam protection
+
+make it where it saves contact form responses and emails notification email to houseplanseditor@gmail.com
+
+- implement basic seo 
+
+You should add:
+
+unique title + meta description for every page
+
+local business schema
+
+service schema if appropriate
+
+FAQ schema
+
+stronger local keyword usage in page copy
+
+a fuller service-area section
+
+- make sure entire site is mobile optimized

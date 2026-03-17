@@ -1,5 +1,8 @@
-import { Router, type IRouter } from "express";
+import { Router, type IRouter, type Request, type Response } from "express";
 import { z } from "zod";
+import nodemailer from "nodemailer";
+import { rateLimit } from "express-rate-limit";
+import { db, contactSubmissionsTable } from "@workspace/db";
 
 const router: IRouter = Router();
 
@@ -10,9 +13,87 @@ const contactSchema = z.object({
   projectType: z.string().optional(),
   location: z.string().optional(),
   message: z.string().min(1, "Message is required"),
+  source: z.string().optional().default("contact-page"),
+  _honey: z.string().optional(),
 });
 
-router.post("/contact", (req, res) => {
+const limiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 5,
+  message: { success: false, error: "Too many submissions. Please try again later or call us directly." },
+  standardHeaders: true,
+  legacyHeaders: false,
+});
+
+function createTransport() {
+  const host = process.env.SMTP_HOST;
+  const user = process.env.SMTP_USER;
+  const pass = process.env.SMTP_PASS;
+  const port = Number(process.env.SMTP_PORT ?? 587);
+
+  if (!host || !user || !pass) return null;
+
+  return nodemailer.createTransport({ host, port, secure: port === 465, auth: { user, pass } });
+}
+
+async function sendNotificationEmail(data: {
+  name: string;
+  email: string;
+  phone?: string;
+  projectType?: string;
+  location?: string;
+  message: string;
+  source?: string;
+}) {
+  const transport = createTransport();
+  if (!transport) {
+    console.log("[email] SMTP not configured — skipping email. Set SMTP_HOST, SMTP_USER, SMTP_PASS to enable.");
+    return;
+  }
+
+  const from = process.env.SMTP_FROM ?? process.env.SMTP_USER;
+  const notifyTo = "houseplanseditor@gmail.com";
+
+  const projectLabel = data.projectType ? `<strong>Project Type:</strong> ${data.projectType}<br>` : "";
+  const locationLabel = data.location ? `<strong>Location:</strong> ${data.location}<br>` : "";
+  const phoneLabel = data.phone ? `<strong>Phone:</strong> ${data.phone}<br>` : "";
+  const sourceLabel = data.source ? `<strong>Source:</strong> ${data.source}<br>` : "";
+
+  const html = `
+    <div style="font-family: Georgia, serif; max-width: 600px; margin: 0 auto; padding: 24px; border: 1px solid #e5e0d8; border-radius: 8px;">
+      <h2 style="color: #2d5a4a; margin-top: 0;">New Contact Form Submission</h2>
+      <p style="color: #666; margin-bottom: 24px;">A new inquiry was submitted through the Residential Designs website.</p>
+      <table style="width: 100%; border-collapse: collapse;">
+        <tr><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;"><strong>Name:</strong></td><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;">${data.name}</td></tr>
+        <tr><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;"><strong>Email:</strong></td><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;"><a href="mailto:${data.email}">${data.email}</a></td></tr>
+        ${data.phone ? `<tr><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;"><strong>Phone:</strong></td><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;">${data.phone}</td></tr>` : ""}
+        ${data.projectType ? `<tr><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;"><strong>Project Type:</strong></td><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;">${data.projectType}</td></tr>` : ""}
+        ${data.location ? `<tr><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;"><strong>Location:</strong></td><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;">${data.location}</td></tr>` : ""}
+        ${data.source ? `<tr><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;"><strong>Form:</strong></td><td style="padding: 8px 0; border-bottom: 1px solid #f0ece4;">${data.source}</td></tr>` : ""}
+      </table>
+      <div style="margin-top: 24px; padding: 16px; background: #f8f5f0; border-radius: 6px;">
+        <strong>Message:</strong>
+        <p style="margin: 8px 0 0; white-space: pre-wrap;">${data.message}</p>
+      </div>
+      <p style="margin-top: 24px; font-size: 13px; color: #999;">Submitted ${new Date().toLocaleString("en-US", { timeZone: "America/Chicago" })} CT</p>
+    </div>
+  `;
+
+  try {
+    await transport.sendMail({
+      from,
+      to: notifyTo,
+      replyTo: data.email,
+      subject: `New Inquiry from ${data.name} — Residential Designs`,
+      html,
+    });
+    console.log(`[email] Notification sent to ${notifyTo}`);
+  } catch (err) {
+    console.error("[email] Failed to send notification:", err);
+  }
+}
+
+router.post("/contact", limiter, async (req: Request, res: Response) => {
   const result = contactSchema.safeParse(req.body);
 
   if (!result.success) {
@@ -24,17 +105,29 @@ router.post("/contact", (req, res) => {
     return;
   }
 
-  const { name, email, phone, projectType, location, message } = result.data;
+  const { name, email, phone, projectType, location, message, source, _honey } = result.data;
 
-  console.log("Contact form submission:", {
-    name,
-    email,
-    phone,
-    projectType,
-    location,
-    message,
-    timestamp: new Date().toISOString(),
-  });
+  if (_honey) {
+    res.json({ success: true, message: "Thank you!" });
+    return;
+  }
+
+  try {
+    await db.insert(contactSubmissionsTable).values({
+      name,
+      email,
+      phone: phone ?? null,
+      projectType: projectType ?? null,
+      location: location ?? null,
+      message,
+      source: source ?? "contact-page",
+    });
+    console.log("[contact] Saved submission from:", name, email);
+  } catch (err) {
+    console.error("[contact] DB save failed:", err);
+  }
+
+  await sendNotificationEmail({ name, email, phone, projectType, location, message, source });
 
   res.json({
     success: true,

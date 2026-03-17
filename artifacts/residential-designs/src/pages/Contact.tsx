@@ -1,4 +1,5 @@
 import { PageLayout } from "@/components/layout/PageLayout";
+import { SEOHead } from "@/components/SEOHead";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { Button } from "@/components/ui/Button";
 import { Phone, Mail, MapPin, CheckCircle2 } from "lucide-react";
@@ -31,6 +32,10 @@ export default function Contact() {
 
   return (
     <PageLayout>
+      <SEOHead
+        title="Contact Residential Designs | Start Your Home Design | Hattiesburg, MS"
+        description="Ready to start designing your home? Contact Stephen Mathis, CPBD at Residential Designs in Hattiesburg, MS. Call 601-264-4403 or fill out our form to get started."
+      />
       <section className="bg-secondary py-20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <FadeIn>

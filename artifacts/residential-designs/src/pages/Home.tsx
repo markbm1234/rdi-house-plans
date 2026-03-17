@@ -3,7 +3,41 @@ import { useState } from "react";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { SEOHead } from "@/components/SEOHead";
 import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Send, CheckCircle, MapPin } from "lucide-react";
+
+const LOCAL_BUSINESS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Residential Designs",
+  "description": "Custom home design and stock house plans by Stephen Mathis, CPBD, serving Hattiesburg and South Mississippi for over 35 years.",
+  "url": "https://www.residentialdesigns.com",
+  "telephone": "+16012644403",
+  "email": "stephen@residentialdesigns.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hattiesburg",
+    "addressRegion": "MS",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 31.3271,
+    "longitude": -89.2903
+  },
+  "areaServed": [
+    "Hattiesburg, MS", "Petal, MS", "Oak Grove, MS", "Sumrall, MS",
+    "Columbia, MS", "Purvis, MS", "Laurel, MS", "South Mississippi"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Stephen Mathis",
+    "jobTitle": "Certified Professional Building Designer (CPBD)"
+  },
+  "openingHours": "Mo-Fr 08:00-17:00",
+  "priceRange": "$$",
+  "sameAs": []
+};
 
 export default function Home() {
   const [formData, setFormData] = useState({
@@ -31,6 +65,7 @@ export default function Home() {
           phone: formData.phone,
           message: formData.vision,
           projectType: "New Home",
+          source: "hero-form",
         }),
       });
       if (res.ok) {
@@ -47,6 +82,11 @@ export default function Home() {
 
   return (
     <PageLayout>
+      <SEOHead
+        title="Custom Home Design & House Plans | Hattiesburg, MS | Residential Designs"
+        description="Stephen Mathis, CPBD brings 35+ years of experience designing custom homes and stock house plans for families across Hattiesburg, Petal, Oak Grove, and South Mississippi."
+        schema={LOCAL_BUSINESS_SCHEMA}
+      />
       {/* HERO SECTION */}
       <section className="relative flex items-center overflow-hidden bg-foreground">
         <div className="absolute inset-0 z-0">
