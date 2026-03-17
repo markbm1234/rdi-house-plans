@@ -42,7 +42,7 @@ export default function Process() {
         />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <FadeIn>
-            <h1 className="text-5xl md:text-6xl font-display font-bold text-white mb-6">A Clear, Straightforward Design Process</h1>
+            <h1 className="text-5xl md:text-6xl font-display font-bold text-white mb-6">Our Home Design Process</h1>
             <p className="text-xl text-white/80 max-w-2xl mx-auto">
               Designing a home doesn't have to be complicated. Residential Designs follows a step-by-step process that helps clients move from early ideas to final construction plans with confidence.
             </p>
