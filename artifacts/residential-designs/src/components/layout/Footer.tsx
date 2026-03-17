@@ -103,7 +103,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-3 text-white/70">
                 <MapPin className="w-5 h-5 text-accent mt-0.5" />
-                <span>Hattiesburg, MS<br/>Serving South Mississippi</span>
+                <span>6659 Hwy 98 West<br/>Hattiesburg, MS 39402<br/>Serving South Mississippi</span>
               </li>
             </ul>
           </div>
