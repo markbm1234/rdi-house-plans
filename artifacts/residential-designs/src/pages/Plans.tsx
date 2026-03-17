@@ -113,9 +113,9 @@ export default function Plans() {
       <section className="bg-secondary py-20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <FadeIn>
-            <h1 className="text-5xl md:text-6xl font-display font-bold text-foreground mb-6">Plans & Gallery</h1>
+            <h1 className="text-5xl md:text-6xl font-display font-bold text-foreground mb-6">Browse Our House Plans</h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Explore a selection of our stock house plans and custom home designs built across South Mississippi.
+              Residential Designs offers a range of stock house plans that can be used as-is or modified to fit your specific needs. Many homeowners start with a plan they like and then work with Stephen to adjust room sizes, porch layouts, rooflines, or garage placement. If you don't see exactly what you want, a custom design can always be created from scratch.
             </p>
           </FadeIn>
         </div>

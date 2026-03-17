@@ -71,12 +71,15 @@ export default function Home() {
               </FadeIn>
               <FadeIn delay={0.25} direction="up">
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-4 leading-tight">
-                  Timeless Home Design, Created for the Way You Live.
+                  Thoughtful Home Design for the Way South Mississippi Lives
                 </h1>
               </FadeIn>
               <FadeIn delay={0.4} direction="up">
-                <p className="text-base md:text-lg text-white/85 mb-5 font-sans leading-relaxed max-w-xl">
-                  Residential Designs helps families across Hattiesburg and South Mississippi create custom homes and practical plan solutions tailored to their land, lifestyle, and goals.
+                <p className="text-base md:text-lg text-white/85 mb-3 font-sans leading-relaxed max-w-xl">
+                  Residential Designs works with families, property owners, and builders across Hattiesburg and South Mississippi to create practical, well-designed homes that fit your lot, your budget, and the way you actually live.
+                </p>
+                <p className="text-sm md:text-base text-white/70 mb-5 font-sans leading-relaxed max-w-xl">
+                  With more than 35 years of experience, Stephen Mathis, CPBD, designs custom homes and stock house plans that are both attractive and buildable. Whether you're building in Hattiesburg, Petal, Oak Grove, Sumrall, or elsewhere in the Pine Belt, our plans are created to work smoothly with local builders, permitting offices, and real-world construction.
                 </p>
               </FadeIn>
               <FadeIn delay={0.55} direction="up">
@@ -252,12 +255,18 @@ export default function Home() {
             </FadeIn>
             <FadeIn direction="left">
               <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-3">About The Designer</h2>
-              <h3 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-6">Experience You Can Build On</h3>
-              <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
-                Led by Stephen Mathis, CPBD, Residential Designs brings over three decades of practical, hands-on experience to every project. We don't just draw pretty pictures; we create buildable, efficient plans that respect your budget and lifestyle.
+              <h3 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-6">Local Experience That Makes the Design Process Easier</h3>
+              <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
+                For more than three decades, Stephen Mathis has helped families across South Mississippi turn ideas into clear, buildable home plans.
               </p>
-              <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-                Whether you're starting with a blank sheet of paper or want to modify an existing layout, we provide the personal attention required to make your dream home a reality.
+              <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
+                At Residential Designs, you work directly with Stephen throughout the design process. That means your project benefits from decades of experience designing homes that work with local building practices, local permitting requirements, and the way families actually live in this region.
+              </p>
+              <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
+                Many clients come in with sketches, inspiration photos, or a rough idea of what they want. Others start with one of our stock plans and modify it to better fit their lot or lifestyle. Either way, the goal is the same: create plans that are attractive, practical to build, and ready for the next step with your builder.
+              </p>
+              <p className="text-sm text-muted-foreground mb-8 italic">
+                Serving Hattiesburg, Petal, Oak Grove, Sumrall, Columbia, Purvis, and communities across South Mississippi.
               </p>
               <Link href="/about">
                 <Button variant="outline" className="group">
@@ -275,8 +284,8 @@ export default function Home() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <FadeIn>
               <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-3">Our Services</h2>
-              <h3 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-6">Everything You Need to Build</h3>
-              <p className="text-muted-foreground text-lg">From initial concepts to final construction documents, we offer comprehensive design services for your next project.</p>
+              <h3 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-6">Everything You Need to Move from Idea to Construction Plans</h3>
+              <p className="text-muted-foreground text-lg">From early concepts to final construction drawings, Residential Designs provides the services needed to turn your ideas into clear, builder-ready plans. Some clients come in knowing exactly what they want. Others start with a stock plan and adapt it to better fit their land or family needs.</p>
             </FadeIn>
           </div>
 

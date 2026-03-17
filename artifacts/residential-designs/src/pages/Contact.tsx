@@ -34,9 +34,9 @@ export default function Contact() {
       <section className="bg-secondary py-20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <FadeIn>
-            <h1 className="text-5xl md:text-6xl font-display font-bold text-foreground mb-6">Let's Talk About Your Project</h1>
+            <h1 className="text-5xl md:text-6xl font-display font-bold text-foreground mb-6">Start Your Home Design</h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Fill out the form below or give us a call. We look forward to hearing about your ideas.
+              Tell us a little about your project and we'll follow up to discuss next steps. Whether you're building in Hattiesburg, Petal, Oak Grove, Sumrall, or elsewhere in South Mississippi, Residential Designs can help you move from idea to practical, builder-ready plans.
             </p>
           </FadeIn>
         </div>

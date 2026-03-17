@@ -7,28 +7,23 @@ const STEPS = [
   {
     num: "01",
     title: "Initial Consultation",
-    desc: "We start with a conversation. Tell Stephen about your land, your lifestyle, your vision, and your budget. This is the most important step — and it's completely pressure-free. We want to ensure we're the right fit for your project.",
+    desc: "We begin with a conversation about your project—your lot, your budget, your priorities, and how you want the home to function. Many clients bring sketches, photos, or examples of homes they like.",
   },
   {
     num: "02",
-    title: "Review of Needs, Style & Budget",
-    desc: "Stephen helps you think through what you actually need in a home — room counts, traffic flow, storage, outdoor living, and style preferences. He brings practical ideas and considerations you may not have thought of.",
+    title: "Layout Development",
+    desc: "Initial floor plan concepts are developed based on your needs and the characteristics of your property. This stage focuses on room relationships, circulation, and overall layout.",
   },
   {
     num: "03",
-    title: "Concept Development",
-    desc: "Based on your input, Stephen develops initial design concepts. You'll see your ideas begin to take shape in a real floor plan and exterior elevation design. This is where the vision starts becoming real.",
+    title: "Refinement",
+    desc: "Through revisions and feedback, the design is adjusted until the layout, exterior appearance, and overall structure work together.",
   },
   {
     num: "04",
-    title: "Design Revisions",
-    desc: "Your feedback matters. Stephen works through revisions with you until the design truly fits your vision. We refine the layout, tweak the elevations, and ensure every square foot serves a purpose. The goal is a plan you're excited to build.",
+    title: "Construction Documents",
+    desc: "Once the design is finalized, the plan set is prepared for permitting and construction. These documents provide builders with the information needed to move forward with confidence.",
   },
-  {
-    num: "05",
-    title: "Final Plan Preparation",
-    desc: "Once the design is fully approved, Stephen prepares complete, buildable construction documents. These highly detailed plans are ready for your builder to price and build, and for local permitting authorities to review.",
-  }
 ];
 
 export default function Process() {
@@ -42,9 +37,9 @@ export default function Process() {
         />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <FadeIn>
-            <h1 className="text-5xl md:text-6xl font-display font-bold text-white mb-6">Our Design Process</h1>
+            <h1 className="text-5xl md:text-6xl font-display font-bold text-white mb-6">A Clear, Straightforward Design Process</h1>
             <p className="text-xl text-white/80 max-w-2xl mx-auto">
-              A clear, collaborative, and proven approach to taking your home from concept to construction-ready plans.
+              Designing a home doesn't have to be complicated. Residential Designs follows a step-by-step process that helps clients move from early ideas to final construction plans with confidence.
             </p>
           </FadeIn>
         </div>

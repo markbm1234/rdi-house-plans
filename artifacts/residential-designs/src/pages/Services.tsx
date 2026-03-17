@@ -9,7 +9,7 @@ export default function Services() {
       id: "custom",
       title: "Custom Home Design",
       subtitle: "Start with a blank canvas",
-      desc: "Work directly with Stephen to create a one-of-a-kind home tailored specifically to your family, your lot, your style, and your budget. We take your ideas, magazine clippings, and Pinterest boards and translate them into a cohesive, buildable plan.",
+      desc: "Every custom home begins with understanding how you want to live in the space. Stephen works with you to develop a layout that fits your property, your family's lifestyle, and your long-term needs. Floor plans are refined through conversation, sketches, and revisions until the design works both functionally and structurally. The result is a one-of-a-kind home plan that your builder can confidently take into construction.",
       img: "/images/service-custom.jpg",
       alt: "Beautiful open concept home interior",
     },
@@ -17,7 +17,7 @@ export default function Services() {
       id: "stock",
       title: "Stock House Plans",
       subtitle: "Proven designs, ready to go",
-      desc: "Browse our portfolio of beautiful, functional pre-designed plans. Stock plans are an excellent way to save time and design fees while still getting a high-quality home. Many of our stock plans have been built multiple times, proving their livability.",
+      desc: "Stock house plans provide a strong starting point for many homeowners. Residential Designs offers a growing library of pre-designed plans that combine practical layouts with proven design features. These plans can save time while still delivering homes that feel thoughtful and well proportioned. Many clients choose a stock plan and then modify it to better fit their lot, family needs, or architectural style.",
       img: "/images/service-stock.jpg",
       alt: "House floor plan blueprints",
     },
@@ -25,7 +25,7 @@ export default function Services() {
       id: "modifications",
       title: "House Plan Modifications",
       subtitle: "Make it yours",
-      desc: "Found a plan you almost love? We can adjust any existing plan to better fit your life. Whether you need to stretch the garage, reconfigure the kitchen, add a bedroom, or change the exterior style, we make the modifications seamlessly.",
+      desc: "If you've found a plan you like but it doesn't quite fit your needs, modifications can often solve the problem. Stephen regularly works with homeowners and builders to adjust existing plans—changing room layouts, adding square footage, adjusting rooflines, or adapting the design for a specific lot. This approach allows you to keep the foundation of a design you like while tailoring it to your project.",
       img: "/images/about-drafting.jpg",
       alt: "Drafting tools on a plan",
     },
@@ -33,7 +33,7 @@ export default function Services() {
       id: "commercial",
       title: "Small Commercial Design",
       subtitle: "Business spaces that work",
-      desc: "We also offer design services for select small commercial projects in South Mississippi. We understand the specific needs of professional offices, boutique retail, and small service buildings, focusing on both curb appeal and functional workflow.",
+      desc: "In addition to residential design, Residential Designs works on select small commercial projects throughout South Mississippi. These typically include offices, small retail buildings, and other projects that benefit from efficient layouts and clear construction documentation. As with residential work, the goal is to produce plans that are practical for contractors and straightforward for permitting.",
       img: "/images/plan-commercial.jpg",
       alt: "Small commercial office building exterior",
     },
@@ -101,7 +101,7 @@ export default function Services() {
           <FadeIn>
             <h2 className="text-3xl font-display font-bold text-white mb-6">Need Construction Plans Prepared?</h2>
             <p className="text-white/80 text-lg mb-8">
-              Regardless of which service you choose, the end result is a complete, detailed set of construction documents. Our plans are known by local builders for their clarity and practicality.
+              Good construction documents make the entire building process smoother. Residential Designs produces detailed, organized plan sets that help contractors understand exactly how the home should be built. Clear plans reduce confusion, limit costly mistakes, and help keep the project moving forward — prepared with local building practices and permitting requirements in mind.
             </p>
             <Link href="/contact">
               <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
