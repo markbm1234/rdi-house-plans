@@ -51,7 +51,7 @@ export default function Home() {
       <section className="relative flex items-center overflow-hidden bg-foreground">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/hero-home.jpg" 
+            src="/images/hpg-2402n.jpg" 
             alt="Beautiful modern farmhouse exterior" 
             className="w-full h-full object-cover opacity-50"
           />
