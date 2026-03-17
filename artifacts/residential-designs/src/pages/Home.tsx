@@ -244,7 +244,7 @@ export default function Home() {
                 <div className="absolute -inset-4 bg-accent/10 rounded-2xl transform -rotate-3 -z-10" />
                 {/* architect drafting desk plans */}
                 <img 
-                  src="/images/about-drafting.jpg" 
+                  src="/images/stephen-drafting.jpg" 
                   alt="Stephen Mathis drafting plans" 
                   className="rounded-2xl shadow-2xl object-cover h-[500px] w-full"
                 />
