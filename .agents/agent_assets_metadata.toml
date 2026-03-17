@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "xOeiL884dpQ7-IJOXhYnu"
+uri = "file://residential-designs-backup.tar.gz"
+type = "unspecified"
+title = "Residential Designs — Full Source Backup"
