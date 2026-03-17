@@ -181,7 +181,7 @@ export default function Home() {
                         disabled={submitting}
                         className="w-full flex items-center justify-center gap-2 bg-accent hover:bg-accent/90 disabled:opacity-60 text-white font-bold py-3 px-6 rounded-lg text-sm uppercase tracking-wider font-sans transition-all shadow-lg hover:shadow-accent/30 hover:shadow-xl"
                       >
-                        {submitting ? "Sending..." : (<><Send className="w-4 h-4" /> Send My Information</>)}
+                        {submitting ? "Sending..." : (<><Send className="w-4 h-4" /> Let's Talk About Your Home</>)}
                       </button>
 
                       <p className="text-white/50 text-xs text-center font-sans">
