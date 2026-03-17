@@ -326,45 +326,31 @@ export default function Home() {
             </FadeIn>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <FadeIn delay={0.1} direction="up">
-              <Link href="/plans">
-                <div className="group cursor-pointer">
-                  <div className="overflow-hidden rounded-2xl mb-4 relative aspect-[4/3]">
-                    {/* modern farmhouse southern style home exterior */}
-                    <img 
-                      src="/images/plan-magnolia.jpg" 
-                      alt="The Magnolia Plan" 
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-primary uppercase tracking-wider">
-                      Stock Plan
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              { planId: "HPG-2402N", name: "The Windlass Grove", spec: "2,402 sq ft • 4 Bed • 3.5 Bath", image: "/images/hpg-2402n.jpg" },
+              { planId: "HPG-1020B", name: "The Hillside Creek",  spec: "1,020 sq ft • 2 Bed • 2 Bath",   image: "/images/hpg-1020b.jpg" },
+              { planId: "HPG-2755N", name: "The Bramblewick",     spec: "2,755 sq ft • 4 Bed • 3.5 Bath", image: "/images/hpg-2755n.jpg" },
+            ].map((plan, i) => (
+              <FadeIn key={plan.planId} delay={(i + 1) * 0.1} direction="up">
+                <Link href="/plans">
+                  <div className="group cursor-pointer">
+                    <div className="overflow-hidden rounded-2xl mb-4 relative aspect-[4/3]">
+                      <img
+                        src={plan.image}
+                        alt={`${plan.name} Plan`}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                      <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-primary uppercase tracking-wider">
+                        {plan.planId}
+                      </div>
                     </div>
+                    <h4 className="text-2xl font-display font-bold mb-2 group-hover:text-primary transition-colors">{plan.name}</h4>
+                    <p className="text-muted-foreground">{plan.spec}</p>
                   </div>
-                  <h4 className="text-2xl font-display font-bold mb-2 group-hover:text-primary transition-colors">The Magnolia</h4>
-                  <p className="text-muted-foreground">2,200 sq ft • 3 Bed • 2 Bath • Classic Southern Farmhouse</p>
-                </div>
-              </Link>
-            </FadeIn>
-            <FadeIn delay={0.2} direction="up">
-              <Link href="/plans">
-                <div className="group cursor-pointer">
-                  <div className="overflow-hidden rounded-2xl mb-4 relative aspect-[4/3]">
-                    {/* luxury custom home exterior sunset */}
-                    <img 
-                      src="/images/plan-cypress.jpg" 
-                      alt="The Cypress Ridge Plan" 
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <div className="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">
-                      Custom Home
-                    </div>
-                  </div>
-                  <h4 className="text-2xl font-display font-bold mb-2 group-hover:text-primary transition-colors">The Cypress Ridge</h4>
-                  <p className="text-muted-foreground">2,850 sq ft • 4 Bed • 3 Bath • Open Concept Living</p>
-                </div>
-              </Link>
-            </FadeIn>
+                </Link>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </section>
