@@ -108,10 +108,8 @@ export default function Services() {
             <p className="text-white/80 text-lg mb-8">
               Good construction documents make the entire building process smoother. Residential Designs produces detailed, organized plan sets that help contractors understand exactly how the home should be built. Clear plans reduce confusion, limit costly mistakes, and help keep the project moving forward — prepared with local building practices and permitting requirements in mind.
             </p>
-            <Link href="/contact">
-              <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-                Contact Us Today
-              </Button>
+            <Link href="/contact" className="inline-flex items-center justify-center rounded-lg border-2 border-white text-white font-semibold px-8 py-3 text-base hover:bg-white hover:text-primary transition-all duration-300">
+              Contact Us Today
             </Link>
           </FadeIn>
         </div>

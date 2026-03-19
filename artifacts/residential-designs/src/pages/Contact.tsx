@@ -202,7 +202,7 @@ export default function Contact() {
                         </div>
                       )}
 
-                      <Button type="submit" size="lg" className="w-full text-lg" isLoading={mutation.isPending}>
+                      <Button type="submit" size="lg" className="w-full text-lg bg-primary hover:bg-primary/90 text-primary-foreground" isLoading={mutation.isPending}>
                         Send Message
                       </Button>
                     </form>
