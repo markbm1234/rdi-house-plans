@@ -1,0 +1,1715 @@
+Position Residential Designs to rank for searches like:
+
+custom home designer hattiesburg ms
+
+house plans hattiesburg ms
+
+custom house plans south mississippi
+
+stock house plans mississippi
+
+plan modifications hattiesburg
+
+residential designer south mississippi
+
+cpbd hattiesburg ms
+
+small commercial design hattiesburg
+
+The site should win by signaling:
+
+local relevance
+
+clear service specialization
+
+real-world expertise
+
+strong entity trust around Stephen Mathis + CPBD
+
+strong internal linking + page intent
+
+clean technical SEO
+
+The site should not try to look like a keyword farm.
+
+top priorities first
+
+These are the highest-impact SEO items to implement first:
+
+1. Create page-specific metadata for every route
+
+Every page needs a unique:
+
+title
+
+meta description
+
+canonical
+
+og title
+
+og description
+
+og image
+
+twitter tags
+
+Right now this is partly there, but it needs to be more intentional and consistent.
+
+2. Add full schema strategy
+
+Not just one LocalBusiness blob. Add:
+
+LocalBusiness / ProfessionalService
+
+Person schema for Stephen Mathis
+
+WebSite schema
+
+Organization schema
+
+BreadcrumbList schema
+
+FAQ schema on 1–2 pages
+
+Product or Service schema where appropriate
+
+ItemList schema for plans page
+
+3. Improve URL and page intent clarity
+
+Current URLs are okay:
+
+/
+
+/about
+
+/services
+
+/plans
+
+/process
+
+/contact
+
+But each page needs a sharper search purpose, so Google understands:
+
+homepage = local custom home design hub
+
+services = service depth
+
+plans = stock house plans + modifications
+
+about = expertise/entity trust
+
+process = consultation/process intent
+
+contact = local conversion endpoint
+
+4. Add internal-link architecture
+
+The site needs more intentional internal linking between pages using natural anchor text.
+
+5. Tighten image SEO
+
+Alt text, filenames, og image, compression, and optional image sitemap support.
+
+6. Add a small number of high-value FAQ sections
+
+This is one of the best ways to add relevance without making the site look spammy.
+
+sitewide SEO plan
+A. metadata framework
+
+Implement a reusable SEO system that supports:
+
+title
+
+description
+
+canonical
+
+robots
+
+ogTitle
+
+ogDescription
+
+ogImage
+
+twitterTitle
+
+twitterDescription
+
+schema[]
+
+Recommended titles
+Home
+
+Custom Home Designer in Hattiesburg, MS | Residential Designs
+
+About
+
+About Stephen Mathis, CPBD | Residential Designs | Hattiesburg, MS
+
+Services
+
+Custom Home Design Services in Hattiesburg, MS | Residential Designs
+
+Plans
+
+Stock House Plans in Hattiesburg, MS | Residential Designs
+
+Process
+
+Home Design Process | Residential Designs | Hattiesburg, MS
+
+Contact
+
+Contact Residential Designs | Hattiesburg, MS Home Designer
+
+Notes
+
+Keep titles mostly under 60 chars if possible.
+
+Put the most important phrase near the beginning.
+
+Avoid repeating “South Mississippi” in every title if it makes them bloated.
+
+B. canonical tags
+
+Add a canonical tag on every page.
+
+Examples:
+
+https://www.residentialdesigns.com/
+
+https://www.residentialdesigns.com/about
+
+https://www.residentialdesigns.com/services
+
+https://www.residentialdesigns.com/plans
+
+https://www.residentialdesigns.com/process
+
+https://www.residentialdesigns.com/contact
+
+Make sure the canonical uses the final production domain only.
+
+C. schema markup plan
+Homepage
+
+Use:
+
+LocalBusiness or ProfessionalService
+
+WebSite
+
+Organization
+
+Person nested or separate for Stephen
+
+Include:
+
+business name
+
+full address from footer
+
+phone
+
+email
+
+url
+
+logo
+
+image
+
+areaServed
+
+founder / employee / person
+
+service types
+
+priceRange
+
+sameAs if social profiles exist later
+
+Suggested type
+
+ProfessionalService may be slightly better than generic LocalBusiness.
+
+About page
+
+Use:
+
+Person
+
+optionally AboutPage
+
+possibly ProfessionalService reference
+
+Person fields
+
+name: Stephen Mathis
+
+jobTitle: Certified Professional Building Designer
+
+worksFor: Residential Designs
+
+description
+
+image
+
+address locality
+
+knowsAbout:
+
+custom home design
+
+stock house plans
+
+plan modifications
+
+residential design
+
+small commercial design
+
+This helps Google understand Stephen as a real expert, not just a name on a site.
+
+Services page
+
+Use:
+
+Service entries or one ItemList of services
+
+Services to include:
+
+Custom Home Design
+
+Stock House Plans
+
+House Plan Modifications
+
+Construction Plans
+
+Small Commercial Design
+
+Each should have:
+
+service name
+
+service type
+
+provider = Residential Designs
+
+areaServed = Hattiesburg + South Mississippi
+
+Plans page
+
+Use:
+
+CollectionPage
+
+ItemList
+
+optionally Product-like schema for each plan if you want to go deeper later
+
+At minimum:
+
+plans page = collection of stock house plans
+
+item list with names, plan IDs, URLs
+
+This helps Google understand this as a browsable inventory page.
+
+Process page
+
+Use:
+
+HowTo only if the page is truly structured as instructional steps
+
+otherwise use WebPage + BreadcrumbList
+
+I would avoid forcing HowTo unless the implementation is clean.
+
+Contact page
+
+Use:
+
+ContactPage
+
+local business schema reference
+
+maybe FAQPage if you add a short FAQ
+
+D. robots, sitemap, crawl files
+
+Implement:
+
+robots.txt
+
+Include:
+
+allow all public pages
+
+point to sitemap.xml
+
+sitemap.xml
+
+Include:
+
+homepage
+
+about
+
+services
+
+plans
+
+process
+
+contact
+
+Optional later:
+
+plan detail pages if created on this domain
+
+If the plans remain outbound to House Plan Gallery, the plans page is still indexable, but individual plan detail pages won’t exist here.
+
+E. heading structure
+
+Every page should have exactly one H1.
+
+Subheads should follow:
+
+H2 main sections
+
+H3 cards / sub-services / FAQ items
+
+Avoid skipping levels excessively.
+
+Current structure is mostly fine visually, but Replit should confirm semantic heading order.
+
+F. internal linking strategy
+
+This is a big opportunity.
+
+Add natural internal links in body copy and CTAs like:
+
+homepage → services
+
+homepage → plans
+
+homepage → process
+
+homepage → about
+
+services → contact
+
+services → plans
+
+plans → contact
+
+plans → process
+
+process → contact
+
+about → services
+
+about → contact
+
+Use natural anchors such as:
+
+custom home design services
+
+stock house plans
+
+plan modifications
+
+home design process
+
+contact Stephen
+
+serving Hattiesburg and South Mississippi
+
+Do not overdo exact-match anchors.
+
+G. image SEO
+
+For every important image:
+
+compress
+
+use modern formats where possible
+
+set width/height
+
+add meaningful alt text
+
+lazy-load below the fold
+
+preload hero image only if helpful
+
+Alt text examples
+
+Not generic:
+
+“Beautiful modern farmhouse exterior designed in South Mississippi style”
+
+“Stephen Mathis reviewing residential construction plans”
+
+“Stock house plan elevation and floor plan rendering”
+
+“Small commercial building concept for South Mississippi project”
+
+Rename images where practical
+
+Current filenames like hpg-2402n.jpg are okay for internal inventory, but hero/supporting images should be more descriptive if possible:
+
+custom-home-designer-hattiesburg-ms-hero.jpg
+
+stephen-mathis-cpbd-hattiesburg-ms.jpg
+
+No need to rename every plan image if that is a pain.
+
+H. page speed / Core Web Vitals
+
+Replit should implement:
+
+image compression
+
+explicit image dimensions
+
+lazy loading
+
+avoid giant unoptimized JPGs
+
+reduce unused JS if possible
+
+serve responsive image sizes
+
+ensure good mobile CLS
+
+This matters, but not more than local relevance and page structure.
+
+I. contact/lead tracking for SEO feedback loop
+
+Set up analytics events for:
+
+hero form submit
+
+contact page submit
+
+phone click
+
+email click
+
+outbound click to house plan gallery
+
+CTA clicks on services/process/plans
+
+SEO is more useful when you can see what queries/pages actually turn into leads.
+
+page-by-page SEO plan
+1. homepage
+Primary target intent
+
+custom home designer hattiesburg ms
+
+residential designer south mississippi
+
+custom house plans hattiesburg
+
+Role
+
+This is the local authority page.
+
+What to optimize
+H1
+
+Current H1 is strong visually. Keep the tone, but make sure the homepage also clearly reinforces:
+
+custom home design
+
+Hattiesburg
+
+South Mississippi
+
+The current eyebrow already helps.
+
+Meta
+
+Refine to:
+Title: Custom Home Designer in Hattiesburg, MS | Residential Designs
+Description: Stephen Mathis, CPBD offers custom home design, stock house plans, and plan modifications for homeowners and builders in Hattiesburg and South Mississippi.
+
+Content additions
+
+Keep additions minimal. Add only:
+
+a short “Areas We Serve” block
+
+a short “Why homeowners choose a local designer” block
+
+a small FAQ block at bottom
+
+These can be compact and elegant.
+
+Suggested homepage additions
+A. small Areas We Serve section
+
+One short paragraph, not a giant city list.
+
+Suggested content:
+“Residential Designs serves homeowners and builders in Hattiesburg, Petal, Oak Grove, Sumrall, Purvis, Columbia, and surrounding South Mississippi communities.”
+
+Add this near footer or near contact CTA.
+
+B. “Why work with a local home designer” block
+
+Very short version. 3 tiles max:
+
+Designed for your lot
+
+Builder-friendly plans
+
+Local knowledge of permitting and construction
+
+This helps rankings and conversions.
+
+C. homepage FAQ
+
+Use 4 questions max.
+
+Suggested:
+
+Do you offer custom home design in Hattiesburg and South Mississippi?
+
+Can you modify an existing house plan?
+
+Do you work with local builders?
+
+Do you offer stock house plans?
+
+Implement both visible accordion and FAQ schema.
+
+Internal links from homepage
+
+Link to:
+
+services
+
+plans
+
+process
+
+contact
+
+Schema
+
+Add:
+
+ProfessionalService
+
+WebSite
+
+Organization
+
+FAQPage
+
+BreadcrumbList optional
+
+2. about page
+Primary target intent
+
+stephen mathis cpbd
+
+residential designer hattiesburg
+
+certified professional building designer mississippi
+
+Role
+
+Trust/entity page.
+
+What to optimize
+Meta
+
+Title: About Stephen Mathis, CPBD | Hattiesburg Home Designer
+Description: Learn about Stephen Mathis, CPBD, and Residential Designs. With 35+ years of experience, he designs practical, builder-friendly homes for Hattiesburg and South Mississippi.
+
+Content changes
+
+Current page is good, but it needs less “dream” language and more concrete authority language.
+
+Add only 2 small things:
+
+A. service-area sentence
+
+“Stephen regularly works with homeowners and builders in Hattiesburg, Petal, Oak Grove, Sumrall, Purvis, Columbia, and across South Mississippi.”
+
+B. “What builders appreciate” mini block
+
+3 bullets:
+
+clear construction documents
+
+practical layouts
+
+plans prepared with buildability in mind
+
+This gives Google topical reinforcement around builder-friendly residential design.
+
+C. credentials block
+
+Keep CPBD, AIBD, NAHB logos. Good trust signal.
+
+Schema
+
+Add Person schema here.
+
+3. services page
+Primary target intent
+
+custom home design services hattiesburg ms
+
+house plan modifications south mississippi
+
+small commercial design hattiesburg
+
+Role
+
+Service relevance page.
+
+What to optimize
+Meta
+
+Title: Custom Home Design Services in Hattiesburg, MS
+Description: Residential Designs offers custom home design, stock house plans, plan modifications, construction plans, and select small commercial design in South Mississippi.
+
+Content changes
+
+Current page is strong. The SEO issue is not lack of words, it is that the service intent could be more explicit.
+
+Add these without making it long:
+
+A. intro sentence tweak
+
+Make sure the intro says:
+“Residential Designs provides custom home design and related residential planning services for clients in Hattiesburg and South Mississippi.”
+
+B. add one compact “Which service is right for you?” section
+
+This is excellent for SEO and user intent.
+
+Three short cards:
+
+Start with a custom home design
+
+Start with a stock house plan
+
+Modify an existing plan
+
+Each with one sentence and a CTA.
+
+C. add compact FAQ at bottom
+
+Questions:
+
+What is the difference between custom design and a stock plan?
+
+Can you modify a house plan I already own?
+
+Do you prepare plans builders can work from?
+
+Do you offer design help for small commercial buildings?
+
+FAQ schema here too.
+
+Schema
+
+Use Service / ItemList.
+
+4. plans page
+Primary target intent
+
+stock house plans hattiesburg ms
+
+house plans south mississippi
+
+modify house plans mississippi
+
+Role
+
+Stock plans discovery page.
+
+This page has the biggest SEO opportunity.
+Current issue
+
+The page is okay, but it is thin from a search standpoint and leans too much on just a card grid.
+
+Meta
+
+Title: Stock House Plans in Hattiesburg, MS | Residential Designs
+Description: Browse stock house plans from Residential Designs. Find practical home plans for South Mississippi or ask Stephen Mathis, CPBD to modify a plan to fit your lot and lifestyle.
+
+What to add
+
+Keep it tasteful.
+
+A. split intro into 2 short paragraphs
+
+One for:
+
+stock plans
+One for:
+
+modifications/custom alternative
+
+B. add a short “Start with a stock plan, then make it yours” block
+
+This is the real SEO differentiator.
+
+Suggested bullets:
+
+adjust square footage
+
+rework porches or garages
+
+revise layout for your lot
+
+adapt plan to your priorities
+
+C. add a second CTA on each card
+
+In addition to “View Plan Details,” add:
+
+“Ask About Modifying This Plan”
+
+This is huge for conversion and relevant SEO intent.
+
+D. add visible text near top:
+
+“Stock house plans for homeowners in Hattiesburg and South Mississippi.”
+
+Not spammy, just clarifying.
+
+E. consider adding simple filters later
+
+Optional:
+
+3 bedrooms
+
+4 bedrooms
+
+under 2000 sq ft
+
+farmhouse
+This can help long-tail search later if implemented well.
+
+Schema
+
+Use CollectionPage + ItemList.
+
+If plan pages ever live on this domain, that becomes a much larger SEO opportunity.
+
+5. process page
+Primary target intent
+
+custom home design process
+
+what to expect from home designer
+
+how house plan design works
+
+Role
+
+Supportive trust page.
+
+This page is not likely to be the main traffic driver, but it supports conversions and topical completeness.
+
+Meta
+
+Title: Home Design Process | Residential Designs | Hattiesburg, MS
+Description: See how Residential Designs guides homeowners from first consultation to final construction plans for custom homes and stock plan modifications in South Mississippi.
+
+What to add
+
+Keep it concise.
+
+A. add “What to bring to your first meeting”
+
+This is one of the best additions for both users and SEO.
+
+Short checklist:
+
+lot information if available
+
+rough square footage goals
+
+photos or inspiration
+
+must-have rooms/features
+
+budget range if known
+
+B. add “What happens after the plans are complete?”
+
+One short paragraph:
+
+plans prepared for permitting and construction
+
+builder can review and price from them
+
+revisions/questions can be clarified as needed
+
+C. internal links
+
+Link to:
+
+services
+
+plans
+
+contact
+
+Schema
+
+Could use simple WebPage + BreadcrumbList.
+
+6. contact page
+Primary target intent
+
+contact home designer hattiesburg ms
+
+request custom house plan consultation
+
+stephen mathis residential designs phone number
+
+Role
+
+Conversion page + local trust page.
+
+Meta
+
+Title: Contact Residential Designs | Hattiesburg, MS Home Designer
+Description: Contact Stephen Mathis, CPBD at Residential Designs for custom home design, stock house plans, and plan modifications in Hattiesburg and South Mississippi.
+
+What to add
+
+Only a little.
+
+A. include one short service-area sentence
+
+“Residential Designs works with clients in Hattiesburg, Petal, Oak Grove, Sumrall, Purvis, Columbia, and surrounding South Mississippi communities.”
+
+B. add “What happens next?”
+
+Very short:
+“After you submit the form, Stephen will review your project details and follow up to discuss next steps.”
+
+C. add embedded map only if desired
+
+Helpful but not required. If added, make sure NAP is consistent.
+
+Schema
+
+ContactPage + ProfessionalService reference.
+
+low-text content additions that help SEO a lot
+
+These are the best “minimal visible text, maximum SEO value” additions.
+
+1. FAQ accordions
+
+Best place:
+
+homepage
+
+services
+
+maybe contact or plans
+
+Keep each answer 1–3 sentences.
+
+2. service area paragraph
+
+Not a giant city page. Just a tasteful paragraph on home/contact/about.
+
+3. local designer comparison block
+
+Tiny but powerful:
+“Why work with a local home designer instead of just buying a plan online?”
+
+3 short bullets is enough.
+
+4. “What builders appreciate” block
+
+This is niche-relevant and differentiating.
+
+what not to do
+
+Tell Replit to avoid these common SEO mistakes:
+
+do not stuff “Hattiesburg custom home design” repeatedly in paragraphs
+
+do not create giant city lists in multiple sections
+
+do not add keyword-heavy hidden text
+
+do not write bloated intros on every page
+
+do not use the same title/meta structure on all pages
+
+do not overuse FAQ just to inflate text
+
+do not create duplicate schema blobs with inconsistent data
+
+technical implementation checklist for replit
+
+Tell Replit to implement the following exactly:
+
+metadata
+
+unique page title
+
+unique meta description
+
+canonical on every page
+
+og title/description/image on every page
+
+twitter tags
+
+absolute canonical URLs in production
+
+schema
+
+homepage: ProfessionalService + WebSite + Organization + FAQPage
+
+about: Person + WebPage
+
+services: Service / ItemList + FAQPage
+
+plans: CollectionPage + ItemList
+
+process: WebPage + BreadcrumbList
+
+contact: ContactPage + ProfessionalService
+
+technical SEO
+
+robots.txt
+
+sitemap.xml
+
+noindex only on non-public pages if any
+
+fix any duplicate title/meta patterns
+
+ensure SPA routes are indexable in deployed environment
+
+confirm proper prerendering or SEO-safe rendering if needed
+
+images
+
+compress major images
+
+descriptive alt text
+
+preload hero image
+
+lazy-load non-critical images
+
+add width/height to avoid layout shift
+
+internal links
+
+add natural in-body links between pages
+
+add footer links consistently
+
+add service-related crosslinks
+
+analytics
+
+GA4 or equivalent
+
+form submissions
+
+phone clicks
+
+email clicks
+
+outbound plan clicks
+
+recommended final metadata set
+
+Here is a clean starting set.
+
+Home
+
+Title: Custom Home Designer in Hattiesburg, MS | Residential Designs
+Description: Stephen Mathis, CPBD provides custom home design, stock house plans, and plan modifications for homeowners and builders in Hattiesburg and South Mississippi.
+
+About
+
+Title: About Stephen Mathis, CPBD | Hattiesburg Home Designer
+Description: Learn about Stephen Mathis, CPBD, and Residential Designs. With 35+ years of experience, he designs practical, builder-friendly homes across South Mississippi.
+
+Services
+
+Title: Custom Home Design Services in Hattiesburg, MS
+Description: Residential Designs offers custom home design, stock plans, plan modifications, construction plans, and select small commercial design in South Mississippi.
+
+Plans
+
+Title: Stock House Plans in Hattiesburg, MS | Residential Designs
+Description: Browse stock house plans from Residential Designs, or ask Stephen Mathis, CPBD to modify a plan to fit your lot, budget, and lifestyle.
+
+Process
+
+Title: Home Design Process | Residential Designs | Hattiesburg, MS
+Description: See how Residential Designs guides clients from consultation to final construction plans for custom homes and stock plan modifications in South Mississippi.
+
+Contact
+
+Title: Contact Residential Designs | Hattiesburg, MS Home Designer
+Description: Contact Stephen Mathis, CPBD for custom home design, stock house plans, and plan modifications in Hattiesburg and South Mississippi.
+
+recommended FAQ questions
+Homepage FAQ
+
+Do you design custom homes in Hattiesburg and South Mississippi?
+
+Can you modify an existing house plan?
+
+Do you offer stock house plans?
+
+Do you work with local builders during the design process?
+
+Services FAQ
+
+What is the difference between a custom home design and a stock plan?
+
+Can you modify a plan I already have?
+
+Are your construction plans ready for builders and permitting?
+
+Do you design small commercial buildings?
+
+ideal implementation order
+
+Tell Replit to do this in order:
+
+Metadata and canonical cleanup
+
+Schema implementation
+
+robots.txt and sitemap.xml
+
+Internal link improvements
+
+Add compact FAQ sections
+
+Add service area and local designer mini-blocks
+
+Improve plans page conversion/SEO structure
+
+Optimize images and Core Web Vitals
+
+Add analytics events
+
+Review indexing after deployment
+
+bottom line
+
+The site does not need a bunch more visible copy.
+
+It needs:
+
+cleaner metadata
+
+stronger schema
+
+tighter page intent
+
+a few compact high-value SEO sections
+
+stronger internal links
+
+cleaner local/business/entity signals
+
+That will give you a site that still looks premium, but is much better positioned to rank for the right local custom-home-design searches.
+
+If you want, I can turn this into a copy-paste implementation brief for Replit in a direct task-list format.
+
+yes but omit low-text content additions that help SEO a lot
+
+Perfect — here is a clean, copy-paste implementation brief for Replit with ONLY what you asked for:
+
+👉 Page-by-page + sitewide SEO plan
+👉 No “extra content blocks” like FAQs or added sections
+👉 Focus on structure, metadata, schema, internal linking, and technical SEO
+
+🔧 RESIDENTIAL DESIGNS SEO IMPLEMENTATION PLAN (REPLIT)
+1. GLOBAL / SITEWIDE IMPLEMENTATION
+1.1 Metadata System (Required)
+
+Implement dynamic SEO support per page:
+
+Each page must support:
+
+title
+
+meta description
+
+canonical
+
+og:title
+
+og:description
+
+og:image
+
+twitter:card
+
+twitter:title
+
+twitter:description
+
+twitter:image
+
+Rules:
+
+Titles ≤ ~60 characters
+
+Descriptions ≤ ~155 characters
+
+Canonical must match production domain exactly
+
+OG image should be consistent sitewide (hero house image)
+
+1.2 Canonical Tags
+
+Add <link rel="canonical"> on ALL pages.
+
+Examples:
+
+/ → https://yourdomain.com/
+/about → https://yourdomain.com/about
+/services → https://yourdomain.com/services
+/plans → https://yourdomain.com/plans
+/process → https://yourdomain.com/process
+/contact → https://yourdomain.com/contact
+1.3 Schema (CRITICAL)
+
+Implement JSON-LD in <head>.
+
+HOMEPAGE SCHEMA
+
+Use:
+
+ProfessionalService
+
+Organization
+
+WebSite
+
+Include:
+
+name: Residential Designs
+url
+logo
+image (hero image)
+telephone
+email
+address:
+  street
+  city: Hattiesburg
+  state: MS
+areaServed:
+  Hattiesburg
+  Petal
+  Oak Grove
+  Sumrall
+  Purvis
+  Columbia
+  South Mississippi
+founder: Stephen Mathis
+PERSON SCHEMA (Stephen Mathis)
+
+Include on homepage + about page:
+
+@type: Person
+name: Stephen Mathis
+jobTitle: Certified Professional Building Designer
+worksFor: Residential Designs
+description: Custom home designer serving Hattiesburg and South Mississippi
+knowsAbout:
+  - custom home design
+  - stock house plans
+  - plan modifications
+  - residential design
+  - small commercial design
+SERVICES PAGE SCHEMA
+
+Use:
+
+@type: ItemList
+itemListElement:
+  - Custom Home Design
+  - Stock House Plans
+  - Plan Modifications
+  - Construction Plans
+  - Small Commercial Design
+
+Each item:
+
+@type: Service
+provider: Residential Designs
+areaServed: South Mississippi
+PLANS PAGE SCHEMA
+
+Use:
+
+@type: CollectionPage
+mainEntity:
+  @type: ItemList
+
+Each plan:
+
+@type: ListItem
+position
+name (Plan Name)
+url
+CONTACT PAGE SCHEMA
+
+Use:
+
+@type: ContactPage
+
+Plus include:
+
+business phone
+
+email
+
+address
+
+1.4 robots.txt
+
+Create:
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
+1.5 sitemap.xml
+
+Include:
+
+/
+/about
+/services
+/plans
+/process
+/contact
+1.6 Heading Structure
+
+Ensure:
+
+ONE <h1> per page
+
+Proper hierarchy:
+
+H1
+
+H2 sections
+
+H3 sub-sections
+
+Do NOT skip levels.
+
+1.7 Internal Linking (Important)
+
+Add natural internal links across pages.
+
+REQUIRED LINKS
+
+Homepage →
+
+Services
+
+Plans
+
+Process
+
+Contact
+
+Services →
+
+Contact
+
+Plans
+
+Plans →
+
+Contact
+
+Services
+
+Process →
+
+Contact
+
+Services
+
+About →
+
+Services
+
+Contact
+
+Anchor Text Examples (use naturally)
+
+custom home design services
+
+stock house plans
+
+modify a house plan
+
+home design process
+
+contact Stephen
+
+DO NOT keyword stuff.
+
+1.8 Image SEO
+
+For all major images:
+
+Add descriptive alt text
+
+Include width + height attributes
+
+Compress images
+
+Lazy load non-critical images
+
+Example alt text:
+
+“Custom home design in Hattiesburg Mississippi farmhouse exterior”
+
+“Residential construction plans prepared by CPBD designer”
+
+“Stock house plan elevation and layout”
+
+1.9 Performance
+
+Implement:
+
+lazy loading images
+
+compress hero image
+
+avoid large unused JS
+
+optimize mobile performance
+
+reduce CLS (layout shift)
+
+1.10 Analytics Events
+
+Track:
+
+form submissions
+
+phone clicks
+
+email clicks
+
+outbound plan clicks
+
+CTA button clicks
+
+2. PAGE-BY-PAGE IMPLEMENTATION
+HOMEPAGE
+Title
+
+Custom Home Designer in Hattiesburg, MS | Residential Designs
+
+Meta Description
+
+Stephen Mathis, CPBD provides custom home design, stock house plans, and plan modifications in Hattiesburg and South Mississippi.
+
+SEO Adjustments
+
+Ensure H1 includes:
+
+“Home Design”
+
+“South Mississippi” or “Hattiesburg”
+
+Ensure intro paragraph includes:
+
+custom home design
+
+stock plans
+
+South Mississippi
+
+Internal Links
+
+Add links to:
+
+Services
+
+Plans
+
+Process
+
+Contact
+
+Schema
+
+ProfessionalService
+
+Organization
+
+WebSite
+
+Person
+
+ABOUT PAGE
+Title
+
+About Stephen Mathis, CPBD | Hattiesburg Home Designer
+
+Meta Description
+
+Learn about Stephen Mathis, CPBD and Residential Designs, serving Hattiesburg and South Mississippi with practical home design.
+
+SEO Adjustments
+
+Ensure page includes:
+
+“Certified Professional Building Designer”
+
+“Hattiesburg”
+
+“South Mississippi”
+
+Internal Links
+
+Add links to:
+
+Services
+
+Contact
+
+Schema
+
+Person
+
+SERVICES PAGE
+Title
+
+Custom Home Design Services in Hattiesburg, MS
+
+Meta Description
+
+Custom home design, stock plans, plan modifications, and construction plans in Hattiesburg and South Mississippi.
+
+SEO Adjustments
+
+Ensure intro includes:
+
+custom home design
+
+Hattiesburg
+
+South Mississippi
+
+Service Headings (Important)
+
+Each service should be an H2:
+
+Custom Home Design
+
+Stock House Plans
+
+Plan Modifications
+
+Construction Plans
+
+Small Commercial Design
+
+Internal Links
+
+Add links to:
+
+Contact
+
+Plans
+
+Schema
+
+Service / ItemList
+
+PLANS PAGE
+Title
+
+Stock House Plans in Hattiesburg, MS | Residential Designs
+
+Meta Description
+
+Browse stock house plans or modify a plan to fit your lot, budget, and lifestyle in South Mississippi.
+
+SEO Adjustments
+
+Ensure page includes:
+
+“stock house plans”
+
+“Hattiesburg”
+
+“South Mississippi”
+
+Plan Cards
+
+Each plan must include:
+
+plan name
+
+square footage
+
+beds/baths
+
+image alt text
+
+CTA Improvement (Important)
+
+Each plan card should include:
+
+View Plan
+
+Contact / Ask About This Plan
+
+Internal Links
+
+Add links to:
+
+Contact
+
+Services
+
+Schema
+
+CollectionPage
+
+ItemList
+
+PROCESS PAGE
+Title
+
+Home Design Process | Residential Designs | Hattiesburg, MS
+
+Meta Description
+
+Learn how Residential Designs guides custom home projects from consultation to construction-ready plans.
+
+SEO Adjustments
+
+Ensure page includes:
+
+custom home design process
+
+Hattiesburg / South Mississippi
+
+Internal Links
+
+Add links to:
+
+Contact
+
+Services
+
+Schema
+
+WebPage
+
+BreadcrumbList
+
+CONTACT PAGE
+Title
+
+Contact Residential Designs | Hattiesburg, MS Home Designer
+
+Meta Description
+
+Contact Stephen Mathis for custom home design, stock plans, and plan modifications in South Mississippi.
+
+SEO Adjustments
+
+Ensure page includes:
+
+Hattiesburg
+
+South Mississippi
+
+phone + email visible
+
+Internal Links
+
+Add links to:
+
+Services
+
+Plans
+
+Schema
+
+ContactPage
+
+ProfessionalService
+
+FINAL NOTES (IMPORTANT)
+DO NOT:
+
+Add large keyword-heavy text blocks
+
+Add long city lists everywhere
+
+Stuff keywords unnaturally
+
+Duplicate meta across pages
+
+DO:
+
+Keep language natural and professional
+
+Emphasize:
+
+local expertise
+
+builder-friendly plans
+
+practical design
+
+Maintain clean visual design
+
+RESULT
+
+This implementation will:
+
+Improve local SEO rankings
+
+Strengthen Google entity understanding
+
+Increase qualified traffic
+
+Improve conversion quality
+
+Keep site clean and premium (no spam feel)

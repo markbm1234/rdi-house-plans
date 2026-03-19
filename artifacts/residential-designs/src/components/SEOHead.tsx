@@ -4,14 +4,16 @@ interface SEOHeadProps {
   title: string;
   description: string;
   canonical?: string;
-  schema?: object;
+  ogImage?: string;
+  schemas?: object[];
 }
 
 const SITE_NAME = "Residential Designs";
-const DEFAULT_IMAGE = "/images/hpg-2402n.jpg";
+const DEFAULT_OG_IMAGE = "https://www.residentialdesigns.com/images/hpg-2402n.jpg";
 
-export function SEOHead({ title, description, canonical, schema }: SEOHeadProps) {
+export function SEOHead({ title, description, canonical, ogImage, schemas }: SEOHeadProps) {
   const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+  const imageUrl = ogImage ?? DEFAULT_OG_IMAGE;
 
   useEffect(() => {
     document.title = fullTitle;
@@ -31,10 +33,11 @@ export function SEOHead({ title, description, canonical, schema }: SEOHeadProps)
     setMeta("og:description", description, "property");
     setMeta("og:type", "website", "property");
     setMeta("og:site_name", SITE_NAME, "property");
-    setMeta("og:image", DEFAULT_IMAGE, "property");
+    setMeta("og:image", imageUrl, "property");
     setMeta("twitter:card", "summary_large_image");
     setMeta("twitter:title", fullTitle);
     setMeta("twitter:description", description);
+    setMeta("twitter:image", imageUrl);
 
     if (canonical) {
       let link = document.querySelector('link[rel="canonical"]');
@@ -46,22 +49,21 @@ export function SEOHead({ title, description, canonical, schema }: SEOHeadProps)
       link.setAttribute("href", canonical);
     }
 
-    if (schema) {
-      const existingScript = document.querySelector('script[data-schema]');
-      if (existingScript) existingScript.remove();
+    document.querySelectorAll('script[data-schema]').forEach(el => el.remove());
+
+    if (schemas && schemas.length > 0) {
+      const graph = { "@context": "https://schema.org", "@graph": schemas };
       const script = document.createElement("script");
       script.setAttribute("type", "application/ld+json");
       script.setAttribute("data-schema", "true");
-      script.textContent = JSON.stringify(schema);
+      script.textContent = JSON.stringify(graph);
       document.head.appendChild(script);
     }
 
     return () => {
-      if (schema) {
-        document.querySelector('script[data-schema]')?.remove();
-      }
+      document.querySelectorAll('script[data-schema]').forEach(el => el.remove());
     };
-  }, [fullTitle, description, canonical, schema]);
+  }, [fullTitle, description, canonical, imageUrl, schemas]);
 
   return null;
 }

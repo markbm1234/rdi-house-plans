@@ -4,20 +4,23 @@ import { PageLayout } from "@/components/layout/PageLayout";
 import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { SEOHead } from "@/components/SEOHead";
-import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Send, CheckCircle, MapPin } from "lucide-react";
+import { CheckCircle2, ArrowRight, HomeIcon, PenTool, Crown, DraftingCompass, Send, CheckCircle, MapPin, ChevronDown } from "lucide-react";
 
-const LOCAL_BUSINESS_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+const PROFESSIONAL_SERVICE_SCHEMA = {
+  "@type": "ProfessionalService",
   "name": "Residential Designs",
   "description": "Custom home design and stock house plans by Stephen Mathis, CPBD, serving Hattiesburg and South Mississippi for over 35 years.",
   "url": "https://www.residentialdesigns.com",
   "telephone": "+16012644403",
   "email": "stephen@residentialdesigns.com",
+  "logo": "https://www.residentialdesigns.com/images/rdi-logo.png",
+  "image": "https://www.residentialdesigns.com/images/hpg-2402n.jpg",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "6659 Hwy 98 West",
     "addressLocality": "Hattiesburg",
     "addressRegion": "MS",
+    "postalCode": "39402",
     "addressCountry": "US"
   },
   "geo": {
@@ -29,15 +32,75 @@ const LOCAL_BUSINESS_SCHEMA = {
     "Hattiesburg, MS", "Petal, MS", "Oak Grove, MS", "Sumrall, MS",
     "Columbia, MS", "Purvis, MS", "Laurel, MS", "South Mississippi"
   ],
+  "openingHours": "Mo-Fr 08:00-17:00",
+  "priceRange": "$$"
+};
+
+const ORGANIZATION_SCHEMA = {
+  "@type": "Organization",
+  "name": "Residential Designs",
+  "url": "https://www.residentialdesigns.com",
+  "logo": "https://www.residentialdesigns.com/images/rdi-logo.png",
   "founder": {
     "@type": "Person",
-    "name": "Stephen Mathis",
-    "jobTitle": "Certified Professional Building Designer (CPBD)"
+    "name": "Stephen Mathis"
   },
-  "openingHours": "Mo-Fr 08:00-17:00",
-  "priceRange": "$$",
-  "sameAs": []
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+16012644403",
+    "contactType": "customer service"
+  }
 };
+
+const WEBSITE_SCHEMA = {
+  "@type": "WebSite",
+  "name": "Residential Designs",
+  "url": "https://www.residentialdesigns.com"
+};
+
+const PERSON_SCHEMA = {
+  "@type": "Person",
+  "name": "Stephen Mathis",
+  "jobTitle": "Certified Professional Building Designer",
+  "worksFor": { "@type": "Organization", "name": "Residential Designs" },
+  "description": "Custom home designer with 35+ years of experience serving Hattiesburg and South Mississippi.",
+  "knowsAbout": ["custom home design", "stock house plans", "plan modifications", "residential design", "small commercial design"]
+};
+
+const FAQ_SCHEMA = {
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you design custom homes in Hattiesburg and South Mississippi?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Residential Designs serves homeowners and builders in Hattiesburg, Petal, Oak Grove, Sumrall, Purvis, Columbia, and communities throughout South Mississippi. Stephen Mathis, CPBD has been designing custom homes in this region for over 35 years." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you modify an existing house plan?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Plan modifications are one of the most common services at Residential Designs. Stephen regularly adjusts room layouts, square footage, rooflines, garage placement, and more to make an existing plan fit your specific lot and needs." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer stock house plans?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Residential Designs offers a selection of stock house plans that can be used as-is or modified to better fit your property, family needs, or budget. Browse available plans on our Plans page." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you work with local builders during the design process?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Stephen designs plans with local builders in mind. Construction documents are organized, detailed, and prepared to work smoothly with South Mississippi building practices and permitting requirements." }
+    }
+  ]
+};
+
+const HOME_FAQS = [
+  { q: "Do you design custom homes in Hattiesburg and South Mississippi?", a: "Yes. Residential Designs serves homeowners and builders in Hattiesburg, Petal, Oak Grove, Sumrall, Purvis, Columbia, and communities throughout South Mississippi. Stephen Mathis, CPBD has been designing custom homes in this region for over 35 years." },
+  { q: "Can you modify an existing house plan?", a: "Yes. Plan modifications are one of the most common services at Residential Designs. Stephen regularly adjusts room layouts, square footage, rooflines, garage placement, and more to make an existing plan fit your specific lot and needs." },
+  { q: "Do you offer stock house plans?", a: "Yes. Residential Designs offers a selection of stock house plans that can be used as-is or modified to better fit your property, family needs, or budget. Browse available plans on our Plans page." },
+  { q: "Do you work with local builders during the design process?", a: "Yes. Stephen designs plans with local builders in mind. Construction documents are organized, detailed, and prepared to work smoothly with South Mississippi building practices and permitting requirements." },
+];
+
+const HOME_SCHEMAS = [PROFESSIONAL_SERVICE_SCHEMA, ORGANIZATION_SCHEMA, WEBSITE_SCHEMA, PERSON_SCHEMA, FAQ_SCHEMA];
 
 export default function Home() {
   const [formData, setFormData] = useState({
@@ -46,6 +109,7 @@ export default function Home() {
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
+  const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData(prev => ({ ...prev, [e.target.name]: e.target.value }));
@@ -83,17 +147,19 @@ export default function Home() {
   return (
     <PageLayout>
       <SEOHead
-        title="Custom Home Design & House Plans | Hattiesburg, MS | Residential Designs"
-        description="Stephen Mathis, CPBD brings 35+ years of experience designing custom homes and stock house plans for families across Hattiesburg, Petal, Oak Grove, and South Mississippi."
-        schema={LOCAL_BUSINESS_SCHEMA}
+        title="Custom Home Designer in Hattiesburg, MS | Residential Designs"
+        description="Stephen Mathis, CPBD provides custom home design, stock house plans, and plan modifications for homeowners and builders in Hattiesburg and South Mississippi."
+        canonical="https://www.residentialdesigns.com/"
+        schemas={HOME_SCHEMAS}
       />
       {/* HERO SECTION */}
       <section className="relative flex items-center overflow-hidden bg-foreground">
         <div className="absolute inset-0 z-0">
           <img 
             src="/images/hpg-2402n.jpg" 
-            alt="Beautiful modern farmhouse exterior" 
+            alt="Custom farmhouse-style home designed by Residential Designs in Hattiesburg, MS"
             className="w-full h-full object-cover opacity-50"
+            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/30" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
@@ -227,8 +293,8 @@ export default function Home() {
                         {submitting ? "Sending..." : (<><Send className="w-4 h-4" /> Let's Talk About Your Home</>)}
                       </button>
 
-                      <p className="text-white/50 text-xs text-center font-sans">
-                        Or call us directly: <a href="tel:6012644403" className="text-white/70 hover:text-accent transition-colors font-semibold">601-264-4403</a>
+                      <p className="text-gray-500 text-xs text-center font-sans">
+                        Or call us directly: <a href="tel:6012644403" className="text-gray-700 hover:text-primary transition-colors font-semibold">601-264-4403</a>
                       </p>
                     </form>
                   </>
@@ -481,6 +547,35 @@ export default function Home() {
               </FadeIn>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-20 bg-secondary border-y border-border">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <FadeIn>
+            <h2 className="text-2xl md:text-3xl font-display font-bold text-foreground mb-2 text-center">Common Questions</h2>
+            <p className="text-muted-foreground text-center mb-8">About custom home design in Hattiesburg and South Mississippi.</p>
+            <div className="space-y-3">
+              {HOME_FAQS.map((faq, i) => (
+                <div key={i} className="border border-border rounded-xl overflow-hidden bg-card">
+                  <button
+                    className="w-full flex items-center justify-between gap-4 px-6 py-4 text-left font-semibold text-foreground hover:bg-secondary transition-colors"
+                    onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                    aria-expanded={openFaq === i}
+                  >
+                    <span>{faq.q}</span>
+                    <ChevronDown className={`w-5 h-5 text-primary flex-shrink-0 transition-transform duration-200 ${openFaq === i ? 'rotate-180' : ''}`} />
+                  </button>
+                  {openFaq === i && (
+                    <div className="px-6 pb-5 pt-1 text-muted-foreground leading-relaxed border-t border-border bg-secondary/30">
+                      {faq.a}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          </FadeIn>
         </div>
       </section>
 

@@ -1,14 +1,53 @@
 import { PageLayout } from "@/components/layout/PageLayout";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { SEOHead } from "@/components/SEOHead";
+import { Link } from "wouter";
 import { Award, Heart, Lightbulb, MapPin, Ruler, MessageCircle } from "lucide-react";
+
+const PERSON_SCHEMA = {
+  "@type": "Person",
+  "name": "Stephen Mathis",
+  "jobTitle": "Certified Professional Building Designer",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Residential Designs",
+    "url": "https://www.residentialdesigns.com"
+  },
+  "description": "Custom home designer with 35+ years of experience serving Hattiesburg and South Mississippi.",
+  "image": "https://www.residentialdesigns.com/images/about-stephen.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hattiesburg",
+    "addressRegion": "MS",
+    "addressCountry": "US"
+  },
+  "knowsAbout": [
+    "custom home design",
+    "stock house plans",
+    "plan modifications",
+    "residential design",
+    "small commercial design"
+  ]
+};
+
+const ABOUT_PAGE_SCHEMA = {
+  "@type": "AboutPage",
+  "name": "About Stephen Mathis, CPBD | Hattiesburg Home Designer",
+  "url": "https://www.residentialdesigns.com/about",
+  "description": "Learn about Stephen Mathis, CPBD, and Residential Designs. With 35+ years of experience, he designs practical, builder-friendly homes across South Mississippi.",
+  "mainEntity": PERSON_SCHEMA
+};
+
+const SCHEMAS = [PERSON_SCHEMA, ABOUT_PAGE_SCHEMA];
 
 export default function About() {
   return (
     <PageLayout>
       <SEOHead
-        title="About Stephen Mathis, CPBD | Residential Designs | Hattiesburg, MS"
-        description="Stephen Mathis, Certified Professional Building Designer, has served South Mississippi families for over 35 years. Learn about his approach, credentials, and design philosophy."
+        title="About Stephen Mathis, CPBD | Hattiesburg Home Designer"
+        description="Learn about Stephen Mathis, CPBD, and Residential Designs. With 35+ years of experience, he designs practical, builder-friendly homes across South Mississippi."
+        canonical="https://www.residentialdesigns.com/about"
+        schemas={SCHEMAS}
       />
       {/* Header */}
       <section className="bg-secondary py-20 border-b border-border">
@@ -30,10 +69,12 @@ export default function About() {
               <FadeIn direction="right">
                 <div className="relative">
                   <div className="absolute inset-0 bg-primary/10 rounded-2xl transform translate-x-4 translate-y-4 -z-10" />
-                  {/* architect reviewing blueprints */}
                   <img 
                     src="/images/about-stephen.jpg" 
-                    alt="Architect reviewing plans" 
+                    alt="Stephen Mathis, CPBD, reviewing residential construction plans at Residential Designs in Hattiesburg, MS"
+                    width={600}
+                    height={600}
+                    loading="lazy"
                     className="rounded-2xl shadow-xl w-full h-[600px] object-cover"
                   />
                 </div>
@@ -57,19 +98,43 @@ export default function About() {
                   <p>
                     Based in Hattiesburg, MS, Stephen has designed thousands of custom homes, modified countless stock plans, and helped families navigate the often overwhelming process of building a house. His approach is rooted in listening, advising, and delivering quality construction documents that builders trust.
                   </p>
+                  <p className="text-base">
+                    Stephen regularly works with homeowners and builders in Hattiesburg, Petal, Oak Grove, Sumrall, Purvis, Columbia, and across South Mississippi. Whether you need <Link href="/services" className="text-primary font-semibold hover:underline">custom home design services</Link> or a <Link href="/plans" className="text-primary font-semibold hover:underline">stock house plan</Link>, he's ready to help.
+                  </p>
                 </div>
 
                 <div className="mt-10 pt-8 border-t border-border">
                   <p className="text-xs font-sans font-bold tracking-[0.2em] uppercase text-muted-foreground mb-5">Credentials &amp; Memberships</p>
                   <div className="flex flex-wrap items-center gap-8">
-                    <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer" className="h-[136px] w-auto object-contain" />
-                    <img src="/images/logo-aibd.png" alt="American Institute of Building Design" className="h-[109px] w-auto object-contain" />
-                    <img src="/images/logo-nahb.png" alt="National Association of Home Builders" className="h-[95px] w-auto object-contain" />
+                    <img src="/images/logo-cpbd.png" alt="Certified Professional Building Designer (CPBD) credential" className="h-[136px] w-auto object-contain" loading="lazy" />
+                    <img src="/images/logo-aibd.png" alt="American Institute of Building Design (AIBD) member" className="h-[109px] w-auto object-contain" loading="lazy" />
+                    <img src="/images/logo-nahb.png" alt="National Association of Home Builders (NAHB) member" className="h-[95px] w-auto object-contain" loading="lazy" />
                   </div>
                 </div>
               </FadeIn>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* What Builders Appreciate */}
+      <section className="py-16 bg-secondary border-y border-border">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <FadeIn>
+            <h2 className="text-2xl md:text-3xl font-display font-bold text-foreground mb-8 text-center">What Builders Appreciate</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {[
+                { title: "Clear Construction Documents", desc: "Plan sets are organized, thorough, and easy for contractors to follow — reducing confusion and change orders in the field." },
+                { title: "Practical Layouts", desc: "Designs are grounded in how homes are actually built. Structural logic and buildability are considered at every stage." },
+                { title: "Prepared for Permitting", desc: "Plans are prepared with local permitting requirements and South Mississippi building practices in mind." },
+              ].map((item, i) => (
+                <div key={i} className="bg-card p-6 rounded-xl border border-border shadow-sm">
+                  <h3 className="font-display font-bold text-lg text-foreground mb-2">{item.title}</h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </FadeIn>
         </div>
       </section>
 
@@ -97,12 +162,31 @@ export default function About() {
               <FadeIn key={i} delay={i * 0.1} direction="up">
                 <div className="bg-primary-foreground/5 p-8 rounded-2xl border border-white/10 hover:bg-primary-foreground/10 transition-colors h-full">
                   <value.icon className="w-10 h-10 text-accent mb-6" />
-                  <h4 className="text-xl font-display font-bold mb-3">{value.title}</h4>
+                  <h3 className="text-xl font-display font-bold mb-3">{value.title}</h3>
                   <p className="text-white/90 leading-relaxed">{value.desc}</p>
                 </div>
               </FadeIn>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-16 bg-background text-center">
+        <div className="max-w-2xl mx-auto px-4">
+          <FadeIn>
+            <p className="text-lg text-muted-foreground mb-6">
+              Ready to work with a local home designer who knows South Mississippi?
+            </p>
+            <div className="flex flex-wrap gap-4 justify-center">
+              <Link href="/services" className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground font-semibold px-6 py-3 hover:bg-primary/90 transition-all duration-300">
+                Our Services
+              </Link>
+              <Link href="/contact" className="inline-flex items-center justify-center rounded-lg border-2 border-primary text-primary font-semibold px-6 py-3 hover:bg-primary hover:text-primary-foreground transition-all duration-300">
+                Contact Stephen
+              </Link>
+            </div>
+          </FadeIn>
         </div>
       </section>
     </PageLayout>

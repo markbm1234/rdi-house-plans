@@ -102,6 +102,35 @@ const CATEGORIES = [
   { id: "stock", label: "Stock Plans" },
 ];
 
+const COLLECTION_PAGE_SCHEMA = {
+  "@type": "CollectionPage",
+  "name": "Stock House Plans in Hattiesburg, MS | Residential Designs",
+  "url": "https://www.residentialdesigns.com/plans",
+  "description": "Browse stock house plans from Residential Designs, or ask Stephen Mathis, CPBD to modify a plan to fit your lot, budget, and lifestyle.",
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Stock House Plans from Residential Designs",
+    "itemListElement": PLANS.map((plan, i) => ({
+      "@type": "ListItem",
+      "position": i + 1,
+      "name": plan.name,
+      "url": plan.link,
+      "description": `${plan.sqft} sq ft · ${plan.beds} bed · ${plan.baths} bath — ${plan.planId}`
+    }))
+  }
+};
+
+const ITEM_LIST_SCHEMA = {
+  "@type": "ItemList",
+  "name": "Stock House Plans",
+  "itemListElement": PLANS.map((plan, i) => ({
+    "@type": "ListItem",
+    "position": i + 1,
+    "name": plan.name,
+    "url": plan.link
+  }))
+};
+
 export default function Plans() {
   const [activeCategory, setActiveCategory] = useState("all");
 
@@ -112,15 +141,20 @@ export default function Plans() {
   return (
     <PageLayout>
       <SEOHead
-        title="House Plans | Stock Home Plans for South Mississippi | Residential Designs"
-        description="Browse stock house plans from Residential Designs — practical, well-proportioned homes designed for South Mississippi. Modify any plan to fit your lot, budget, or style."
+        title="Stock House Plans in Hattiesburg, MS | Residential Designs"
+        description="Browse stock house plans from Residential Designs, or ask Stephen Mathis, CPBD to modify a plan to fit your lot, budget, and lifestyle."
+        canonical="https://www.residentialdesigns.com/plans"
+        schemas={[COLLECTION_PAGE_SCHEMA, ITEM_LIST_SCHEMA]}
       />
       <section className="bg-secondary py-20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <FadeIn>
             <h1 className="text-5xl md:text-6xl font-display font-bold text-foreground mb-6">Browse Our House Plans</h1>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Residential Designs offers a range of stock house plans that can be used as-is or modified to fit your specific needs. Many homeowners start with a plan they like and then work with Stephen to adjust room sizes, porch layouts, rooflines, or garage placement. If you don't see exactly what you want, a custom design can always be created from scratch.
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-4">
+              Stock house plans for homeowners in Hattiesburg and South Mississippi. Each plan can be used as-is or modified to fit your lot, lifestyle, and budget.
+            </p>
+            <p className="text-base text-muted-foreground max-w-2xl mx-auto">
+              Many clients start with a plan they like, then work with Stephen to adjust room sizes, porch layouts, rooflines, or garage placement. If you don't see exactly what you need, a fully custom design is always an option.
             </p>
           </FadeIn>
         </div>
@@ -157,7 +191,8 @@ export default function Plans() {
                   <div className="relative h-64 overflow-hidden">
                     <img 
                       src={plan.image} 
-                      alt={plan.name} 
+                      alt={`${plan.name} — ${plan.planId} stock house plan, ${plan.sqft} sq ft, ${plan.beds} bed ${plan.baths} bath`}
+                      loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                     <div className="absolute top-4 right-4 bg-background/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-foreground shadow-sm">
@@ -183,14 +218,22 @@ export default function Plans() {
                       </div>
                     </div>
                     
-                    <a
-                      href={plan.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full inline-flex items-center justify-center rounded-lg border-2 border-primary text-primary font-semibold px-6 py-3 text-sm hover:bg-primary hover:text-primary-foreground transition-all duration-300"
-                    >
-                      View Plan Details
-                    </a>
+                    <div className="flex flex-col gap-2">
+                      <a
+                        href={plan.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full inline-flex items-center justify-center rounded-lg border-2 border-primary text-primary font-semibold px-6 py-3 text-sm hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+                      >
+                        View Plan Details
+                      </a>
+                      <Link
+                        href={`/contact?plan=${plan.planId}`}
+                        className="w-full inline-flex items-center justify-center rounded-lg bg-secondary border border-border text-foreground font-medium px-6 py-2.5 text-sm hover:bg-primary/10 hover:border-primary/30 transition-all duration-300"
+                      >
+                        Ask About Modifying This Plan
+                      </Link>
+                    </div>
                   </div>
                 </div>
               </FadeIn>

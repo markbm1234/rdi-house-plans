@@ -7,6 +7,27 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { contactSchema, type ContactInput, useSubmitContact } from "@/hooks/use-contact";
 
+const CONTACT_PAGE_SCHEMA = {
+  "@type": "ContactPage",
+  "name": "Contact Residential Designs | Hattiesburg, MS Home Designer",
+  "url": "https://www.residentialdesigns.com/contact",
+  "description": "Contact Stephen Mathis, CPBD for custom home design, stock house plans, and plan modifications in Hattiesburg and South Mississippi.",
+  "mainEntity": {
+    "@type": "ProfessionalService",
+    "name": "Residential Designs",
+    "telephone": "+16012644403",
+    "email": "stephen@residentialdesigns.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6659 Hwy 98 West",
+      "addressLocality": "Hattiesburg",
+      "addressRegion": "MS",
+      "postalCode": "39402",
+      "addressCountry": "US"
+    }
+  }
+};
+
 export default function Contact() {
   const mutation = useSubmitContact();
   
@@ -33,8 +54,10 @@ export default function Contact() {
   return (
     <PageLayout>
       <SEOHead
-        title="Contact Residential Designs | Start Your Home Design | Hattiesburg, MS"
-        description="Ready to start designing your home? Contact Stephen Mathis, CPBD at Residential Designs in Hattiesburg, MS. Call 601-264-4403 or fill out our form to get started."
+        title="Contact Residential Designs | Hattiesburg, MS Home Designer"
+        description="Contact Stephen Mathis, CPBD for custom home design, stock house plans, and plan modifications in Hattiesburg and South Mississippi."
+        canonical="https://www.residentialdesigns.com/contact"
+        schemas={[CONTACT_PAGE_SCHEMA]}
       />
       <section className="bg-secondary py-20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -54,7 +77,7 @@ export default function Contact() {
             {/* Contact Info */}
             <div className="lg:col-span-4 space-y-10">
               <FadeIn direction="right">
-                <h3 className="text-2xl font-display font-bold text-foreground mb-6">Get in Touch</h3>
+                <h2 className="text-2xl font-display font-bold text-foreground mb-6">Get in Touch</h2>
                 
                 <div className="space-y-6">
                   <a href="tel:6012644403" className="flex items-start gap-4 group">
@@ -84,17 +107,26 @@ export default function Contact() {
                     <div>
                       <p className="text-sm font-bold text-muted-foreground uppercase tracking-wider mb-1">Service Area</p>
                       <p className="text-lg font-medium text-foreground">Hattiesburg & <br/>South Mississippi</p>
+                      <p className="text-sm text-muted-foreground mt-1">Petal, Oak Grove, Sumrall, Purvis, Columbia, and surrounding communities</p>
                     </div>
                   </div>
                 </div>
 
-                <div className="mt-12 p-6 bg-card border border-border rounded-xl shadow-sm">
-                  <h4 className="font-display font-bold text-xl mb-3">Office Hours</h4>
+                <div className="mt-10 p-6 bg-card border border-border rounded-xl shadow-sm">
+                  <h3 className="font-display font-bold text-xl mb-3">Office Hours</h3>
                   <ul className="space-y-2 text-muted-foreground">
                     <li className="flex justify-between"><span>Monday - Friday</span> <span>8:00 AM - 5:00 PM</span></li>
                     <li className="flex justify-between"><span>Saturday - Sunday</span> <span>Closed</span></li>
                   </ul>
                   <p className="text-sm italic mt-4 pt-4 border-t border-border">Consultations by appointment</p>
+                </div>
+
+                {/* What happens next */}
+                <div className="mt-6 p-6 bg-primary/5 border border-primary/20 rounded-xl">
+                  <h3 className="font-display font-bold text-lg text-foreground mb-3">What Happens Next?</h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    After you submit the form, Stephen will review your project details and follow up to discuss next steps. The initial consultation is free.
+                  </p>
                 </div>
               </FadeIn>
             </div>
