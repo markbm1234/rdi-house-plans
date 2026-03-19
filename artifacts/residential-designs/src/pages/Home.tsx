@@ -135,27 +135,27 @@ export default function Home() {
 
             {/* RIGHT — Contact Form */}
             <FadeIn delay={0.3} direction="left">
-              <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 md:p-6 shadow-2xl">
+              <div className="bg-[#F3F1EC] border border-[#E0DDD6] rounded-2xl p-5 md:p-6 shadow-2xl">
                 {submitted ? (
                   <div className="text-center py-8">
-                    <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <CheckCircle className="w-8 h-8 text-accent" />
+                    <div className="w-16 h-16 bg-primary/15 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <CheckCircle className="w-8 h-8 text-primary" />
                     </div>
-                    <h3 className="text-2xl font-display font-bold text-white mb-2">Thank You!</h3>
-                    <p className="text-white/80 font-sans">Stephen will be in touch with you shortly. We look forward to hearing about your project.</p>
-                    <p className="text-white/60 text-sm mt-4 font-sans">Or call us now: <a href="tel:6012644403" className="text-accent font-semibold hover:underline">601-264-4403</a></p>
+                    <h3 className="text-2xl font-display font-bold text-gray-800 mb-2">Thank You!</h3>
+                    <p className="text-gray-600 font-sans">Stephen will be in touch with you shortly. We look forward to hearing about your project.</p>
+                    <p className="text-gray-500 text-sm mt-4 font-sans">Or call us now: <a href="tel:6012644403" className="text-primary font-semibold hover:underline">601-264-4403</a></p>
                   </div>
                 ) : (
                   <>
                     <div className="mb-4">
-                      <h2 className="text-xl font-display font-bold text-white mb-0.5">Get Started Today</h2>
-                      <p className="text-white/70 text-sm font-sans">Tell us about your project — no obligation.</p>
+                      <h2 className="text-xl font-display font-bold text-gray-800 mb-0.5">Get Started Today</h2>
+                      <p className="text-gray-500 text-sm font-sans">Tell us about your project — no obligation.</p>
                     </div>
 
                     <form onSubmit={handleSubmit} className="space-y-3">
                       <div className="grid grid-cols-2 gap-3">
                         <div>
-                          <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">First Name</label>
+                          <label className="block text-xs font-semibold text-gray-600 uppercase tracking-wider mb-1.5 font-sans">First Name</label>
                           <input
                             type="text"
                             name="firstName"
@@ -163,11 +163,11 @@ export default function Home() {
                             onChange={handleChange}
                             required
                             placeholder="James"
-                            className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all"
+                            className="w-full bg-white border border-gray-300 rounded-lg px-3 py-2.5 text-gray-800 placeholder-gray-400 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/60 transition-all"
                           />
                         </div>
                         <div>
-                          <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">Last Name</label>
+                          <label className="block text-xs font-semibold text-gray-600 uppercase tracking-wider mb-1.5 font-sans">Last Name</label>
                           <input
                             type="text"
                             name="lastName"
@@ -175,25 +175,25 @@ export default function Home() {
                             onChange={handleChange}
                             required
                             placeholder="Smith"
-                            className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all"
+                            className="w-full bg-white border border-gray-300 rounded-lg px-3 py-2.5 text-gray-800 placeholder-gray-400 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/60 transition-all"
                           />
                         </div>
                       </div>
 
                       <div>
-                        <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">Phone Number</label>
+                        <label className="block text-xs font-semibold text-gray-600 uppercase tracking-wider mb-1.5 font-sans">Phone Number</label>
                         <input
                           type="tel"
                           name="phone"
                           value={formData.phone}
                           onChange={handleChange}
                           placeholder="(601) 555-0123"
-                          className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all"
+                          className="w-full bg-white border border-gray-300 rounded-lg px-3 py-2.5 text-gray-800 placeholder-gray-400 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/60 transition-all"
                         />
                       </div>
 
                       <div>
-                        <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">Email Address</label>
+                        <label className="block text-xs font-semibold text-gray-600 uppercase tracking-wider mb-1.5 font-sans">Email Address</label>
                         <input
                           type="email"
                           name="email"
@@ -201,23 +201,23 @@ export default function Home() {
                           onChange={handleChange}
                           required
                           placeholder="james@example.com"
-                          className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all"
+                          className="w-full bg-white border border-gray-300 rounded-lg px-3 py-2.5 text-gray-800 placeholder-gray-400 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/60 transition-all"
                         />
                       </div>
 
                       <div>
-                        <label className="block text-xs font-semibold text-white/70 uppercase tracking-wider mb-1.5 font-sans">What Are You Looking For in Your New Home?</label>
+                        <label className="block text-xs font-semibold text-gray-600 uppercase tracking-wider mb-1.5 font-sans">What Are You Looking For in Your New Home?</label>
                         <textarea
                           name="vision"
                           value={formData.vision}
                           onChange={handleChange}
                           rows={2}
                           placeholder="Tell us about your dream home — style, size, must-haves, location..."
-                          className="w-full bg-white/10 border border-white/25 rounded-lg px-3 py-2.5 text-white placeholder-white/40 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/60 transition-all resize-none"
+                          className="w-full bg-white border border-gray-300 rounded-lg px-3 py-2.5 text-gray-800 placeholder-gray-400 text-sm font-sans focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/60 transition-all resize-none"
                         />
                       </div>
 
-                      {error && <p className="text-red-300 text-sm font-sans">{error}</p>}
+                      {error && <p className="text-red-600 text-sm font-sans">{error}</p>}
 
                       <button
                         type="submit"
