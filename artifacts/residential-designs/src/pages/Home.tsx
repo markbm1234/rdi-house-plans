@@ -106,7 +106,7 @@ export default function Home() {
             <div>
               <FadeIn delay={0.1} direction="up">
                 <span className="inline-block py-1 px-3 rounded-full bg-primary/30 backdrop-blur-md border border-primary/40 text-white font-sans text-xs font-bold tracking-widest uppercase mb-4">
-                  House Plans in Hattiesburg and South Mississippi
+                  Custom Home Design in Hattiesburg & South Mississippi
                 </span>
               </FadeIn>
               <FadeIn delay={0.25} direction="up">
