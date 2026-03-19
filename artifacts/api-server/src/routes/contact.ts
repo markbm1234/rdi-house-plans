@@ -24,9 +24,12 @@ async function getGeoFromIp(ip: string): Promise<{ city?: string; state?: string
       headers: { "User-Agent": "residential-designs-site/1.0" },
     });
     if (!res.ok) return {};
-    const data = await res.json() as { city?: string; region?: string; error?: boolean };
+    const data = await res.json() as { city?: string; region?: string; country_name?: string; error?: boolean };
     if (data.error) return {};
-    return { city: data.city, state: data.region };
+    return {
+      city: data.city ?? data.country_name,
+      state: data.region,
+    };
   } catch {
     return {};
   }
@@ -36,7 +39,6 @@ async function addToMailerLite(data: {
   name: string;
   email: string;
   phone?: string;
-  projectType?: string;
   message?: string;
   ip?: string;
 }) {
@@ -65,7 +67,7 @@ async function addToMailerLite(data: {
           name: firstName,
           last_name: lastName ?? "",
           phone: data.phone ?? "",
-          company: data.projectType ?? "",
+          company: "",
           city: geo.city ?? "",
           state: geo.state ?? "",
           comments: data.message ?? "",
@@ -213,7 +215,7 @@ router.post("/contact", limiter, async (req: Request, res: Response) => {
   await sendNotificationEmail({ name, email, phone, projectType, location, message, source });
 
   const clientIp = (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() ?? req.ip ?? "";
-  await addToMailerLite({ name, email, phone, projectType, message, ip: clientIp });
+  await addToMailerLite({ name, email, phone, message, ip: clientIp });
 
   res.json({
     success: true,
