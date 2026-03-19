@@ -6,12 +6,39 @@ import { db, contactSubmissionsTable } from "@workspace/db";
 
 const MAILERLITE_GROUP_ID = "182333508877813690";
 
+function toTitleCase(str: string): string {
+  return str
+    .toLowerCase()
+    .split(" ")
+    .map(w => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
+async function getGeoFromIp(ip: string): Promise<{ city?: string; state?: string }> {
+  const cleanIp = ip.replace(/^::ffff:/, "");
+  if (cleanIp === "127.0.0.1" || cleanIp === "::1" || cleanIp.startsWith("192.168") || cleanIp.startsWith("10.")) {
+    return {};
+  }
+  try {
+    const res = await fetch(`https://ipapi.co/${cleanIp}/json/`, {
+      headers: { "User-Agent": "residential-designs-site/1.0" },
+    });
+    if (!res.ok) return {};
+    const data = await res.json() as { city?: string; region?: string; error?: boolean };
+    if (data.error) return {};
+    return { city: data.city, state: data.region };
+  } catch {
+    return {};
+  }
+}
+
 async function addToMailerLite(data: {
   name: string;
   email: string;
   phone?: string;
   projectType?: string;
-  location?: string;
+  message?: string;
+  ip?: string;
 }) {
   const apiKey = process.env.MAILERLITE_API_KEY;
   if (!apiKey) {
@@ -19,36 +46,38 @@ async function addToMailerLite(data: {
     return;
   }
 
-  const [firstName, ...rest] = data.name.trim().split(" ");
-  const lastName = rest.join(" ") || undefined;
+  const parts = toTitleCase(data.name.trim()).split(" ");
+  const firstName = parts[0];
+  const lastName = parts.slice(1).join(" ") || undefined;
+
+  const geo = data.ip ? await getGeoFromIp(data.ip) : {};
 
   try {
-    const res = await fetch(
-      `https://connect.mailerlite.com/api/subscribers`,
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${apiKey}`,
+    const res = await fetch("https://connect.mailerlite.com/api/subscribers", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        email: data.email,
+        fields: {
+          name: firstName,
+          last_name: lastName ?? "",
+          phone: data.phone ?? "",
+          company: data.projectType ?? "",
+          city: geo.city ?? "",
+          state: geo.state ?? "",
+          comments: data.message ?? "",
         },
-        body: JSON.stringify({
-          email: data.email,
-          fields: {
-            name: firstName,
-            last_name: lastName,
-            phone: data.phone ?? "",
-            city: data.location ?? "",
-            company: data.projectType ?? "",
-          },
-          groups: [MAILERLITE_GROUP_ID],
-          status: "active",
-        }),
-      }
-    );
+        groups: [MAILERLITE_GROUP_ID],
+        status: "active",
+      }),
+    });
 
     if (res.ok) {
       const body = await res.json();
-      console.log("[mailerlite] Subscriber added:", body?.data?.email ?? data.email);
+      console.log("[mailerlite] Subscriber added:", body?.data?.email ?? data.email, "| city:", geo.city, "| state:", geo.state);
     } else {
       const err = await res.text();
       console.error("[mailerlite] Failed to add subscriber:", res.status, err);
@@ -182,7 +211,9 @@ router.post("/contact", limiter, async (req: Request, res: Response) => {
   }
 
   await sendNotificationEmail({ name, email, phone, projectType, location, message, source });
-  await addToMailerLite({ name, email, phone, projectType, location });
+
+  const clientIp = (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() ?? req.ip ?? "";
+  await addToMailerLite({ name, email, phone, projectType, message, ip: clientIp });
 
   res.json({
     success: true,
