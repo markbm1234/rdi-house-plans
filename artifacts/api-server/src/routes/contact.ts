@@ -4,6 +4,60 @@ import nodemailer from "nodemailer";
 import { rateLimit } from "express-rate-limit";
 import { db, contactSubmissionsTable } from "@workspace/db";
 
+const MAILERLITE_GROUP_ID = "182333508877813690";
+
+async function addToMailerLite(data: {
+  name: string;
+  email: string;
+  phone?: string;
+  projectType?: string;
+  location?: string;
+}) {
+  const apiKey = process.env.MAILERLITE_API_KEY;
+  if (!apiKey) {
+    console.log("[mailerlite] MAILERLITE_API_KEY not set — skipping subscriber add.");
+    return;
+  }
+
+  const [firstName, ...rest] = data.name.trim().split(" ");
+  const lastName = rest.join(" ") || undefined;
+
+  try {
+    const res = await fetch(
+      `https://connect.mailerlite.com/api/subscribers`,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          email: data.email,
+          fields: {
+            name: firstName,
+            last_name: lastName,
+            phone: data.phone ?? "",
+            city: data.location ?? "",
+            company: data.projectType ?? "",
+          },
+          groups: [MAILERLITE_GROUP_ID],
+          status: "active",
+        }),
+      }
+    );
+
+    if (res.ok) {
+      const body = await res.json();
+      console.log("[mailerlite] Subscriber added:", body?.data?.email ?? data.email);
+    } else {
+      const err = await res.text();
+      console.error("[mailerlite] Failed to add subscriber:", res.status, err);
+    }
+  } catch (err) {
+    console.error("[mailerlite] Request error:", err);
+  }
+}
+
 const router: IRouter = Router();
 
 const contactSchema = z.object({
@@ -128,6 +182,7 @@ router.post("/contact", limiter, async (req: Request, res: Response) => {
   }
 
   await sendNotificationEmail({ name, email, phone, projectType, location, message, source });
+  await addToMailerLite({ name, email, phone, projectType, location });
 
   res.json({
     success: true,
