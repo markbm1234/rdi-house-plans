@@ -1,0 +1,194 @@
+i would like you to add more plans to the plans gallery / site.. I'm giving you the info in the same format as before...
+
+plan id
+plan name
+# beds / # baths
+sq ft
+
+and a link to the front elevation image.  You should download and store locally. not just link to it.
+
+it is possible that i have items below that you have already added.   
+
+to confirm before inserting, compare the plan id... For example, look at HPG-1800-9BN plan id and see if you already have one with that same id... if so, don't add duplicate... also there might be slight variations in id.   for example, HPG-1800-9BN is the same as HPG-1800-9BN-1 is the same as HPG-18009BN is the same as HPG-18009BN-1
+
+
+HPG-1800-9BN
+
+The Blackberry Run
+
+Bedrooms: 3 / Baths: 2.5
+
+Living Sq. Ft.: 1800
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-18009bn-1-the-blackberry-run-801923_1024x1024@2x.jpg?v=1745931180
+
+ 
+
+HPG-1600CN
+
+The Hickory Glen
+
+Bedrooms: 3 / Baths: 2
+
+Living Sq. Ft.: 1600
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1600cn-the-hickory-glen-190683_720x.jpg?v=1741653303
+
+ 
+
+HPG-1020BN
+
+The Driftwood Trail
+
+Bedrooms: 2 / Baths: 2
+
+Living Sq. Ft.: 1020
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1020bn-1-the-driftwood-trail-307809_720x.png?v=1743483166
+
+ 
+
+HPG-872N
+
+The Silverleaf Trail
+
+Bedrooms: 1 / Baths: 1.5
+
+Living Sq. Ft.: 872
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/front-elevation_1024x1024@2x.png?v=1743436328
+
+ 
+
+HPG-1800-9N
+
+The Magnolia Bluff
+
+Bedrooms: 3 / Baths: 2
+
+Living Sq. Ft.: 1800
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1800-9n-the-magnolia-bluff-307069_1024x1024@2x.jpg?v=1741653305
+
+ 
+
+HPG-1817N
+
+The Spruce Meadow
+
+Bedrooms: 3 / Baths: 2
+
+Living Sq. Ft.: 1817
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1817n-the-spruce-meadow-719050_1024x1024@2x.jpg?v=1741653309
+
+ 
+
+ 
+
+HPG-2000DN
+
+The Thistlebank
+
+Bedrooms: 4 / Baths: 3
+
+Living Sq. Ft.: 2000
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-2000dn-1-the-thistlebank-455928_1024x1024@2x.jpg?v=1745931176
+
+ 
+
+HPG-1416CN
+
+The Aspen Grove
+
+Bedrooms: 3 / Baths: 2
+
+Living Sq. Ft.: 1416
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1416cn-the-aspen-grove-711984_1024x1024@2x.jpg?v=1741653303
+ 
+
+HPG-1800EN
+
+The Wild Fern Cove
+
+Bedrooms: 3 / Baths: 2.5
+
+Living Sq. Ft.: 1800
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1800en-1-the-wild-fern-cove-6302647_1024x1024@2x.png?v=1755031148
+
+ 
+
+HPG-1870N
+
+The Timber Shade
+
+Bedrooms: 3 / Baths: 2.5
+
+Living Sq. Ft.: 1870
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1870n-1-the-timber-shade-7828672_1024x1024@2x.png?v=1755031147
+
+ 
+ 
+
+HPG-1640N
+
+The Pinecone Bluff
+
+Bedrooms: 3 / Baths: 2
+
+Living Sq. Ft.: 1640
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1640n-1-the-pinecone-bluff-659283_1024x1024@2x.jpg?v=1745931176
+
+HPG-2107N
+
+The Moss Creek Hollow
+
+Bedrooms: 3 / Baths: 2.5
+
+Living Sq. Ft.: 2107
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-2107n-1-the-moss-creek-hollow-2312198_1024x1024@2x.png?v=1755031148
+
+ 
+ 
+
+HPG-1800CN
+
+The Misty Ridge
+
+Bedrooms: 3 / Baths: 2
+
+Living Sq. Ft.: 1800
+
+ 
+
+https://houseplangallery.com/cdn/shop/files/hpg-1800cn-1-the-misty-ridge-978800_1024x1024@2x.jpg?v=1750722579
